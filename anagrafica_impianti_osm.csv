@@ -1,6 +1,6 @@
 31521;Vianello Luigi Gas;45.7693460;13.6467583;;;Vega Carburanti S.P.A.
 6986;IP;46.1706773;13.2061457;;;Jetrent S.R.L.
-49589;Agip;45.9375709;13.6166099;;;Diana Massimiliano
+;Enilive;45.9375709;13.6166099;;;
 ;Enilive;45.8083860;13.4428020;;;
 57759;Agip;45.8054850;13.5091920;;;GOGOTRANSFER di Andrea Buttignon
 50484;Agip;45.9279270;13.6132190;;;04130
@@ -30,7 +30,7 @@
 46189;Esso;45.6817891;13.4047546;;;Geff S.R.L.
 51809;Eni;46.2035220;13.1204010;;;
 11611;Q8;45.9567353;13.4662431;;;Servizi & Gestioni Italia S.R.L.
-43452;Repsol;45.9345980;13.6131230;;;Pierre Rifornimenti di Ponzalli Roberto
+;Esso;45.9345980;13.6131230;;;
 11610;Q8;45.9344680;13.6069700;;;Servizi & Gestioni Italia S.R.L.
 11608;Q8;45.8860765;13.4962677;;;Servizi & Gestioni Italia S.R.L.
 11606;Q8;45.8060980;13.5386540;;;Servizi & Gestioni Italia S.R.L.
@@ -62,7 +62,6 @@
 11773;Q8 Easy;45.9661302;12.6399320;;;Servizi & Gestioni Italia S.R.L.
 29551;Shell;45.9476440;12.6831790;;;Zanetti S.N.C. di Zanetti Nicola e C.
 24883;SMP;45.9386935;12.4973751;;;Sanson Alessandro
-11774;Q8;46.1066786;12.8996309;;;Servizi & Gestioni Italia S.R.L.
 30014;Tamoil;45.9723160;12.6821280;;;De Carlo Carlo di De Carlo Vania & C. S.N.C.
 34369;Esso;45.9749276;12.6505677;;;Tesolin Fabio
 31589;Tamoil;46.1881286;13.1161660;;;Nuova Sidap S.R.L.
@@ -76,7 +75,7 @@
 44585;IP;46.0147220;13.1089240;;;
 39463;;45.9615862;12.7047137;;;Tumiotto Francesco & C. S.N.C.
 5681;Costantin;45.9785123;12.6934686;;;Della Zotta Giancarlo
-35107;TotalErg;46.2680481;13.1190521;;;Be.Oil di Fabbro Edoardo & C. S.A.S.
+35107;Q8 Gemona;46.2680481;13.1190521;;;Faber di Fabbro Veronica & C. S.N.C.
 33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio
 5239;San Marco Petroli;45.9045818;13.2463972;;;
 9179;Fly;46.0926934;13.0730984;;;Lb di Lauzzana Rita
@@ -99,10 +98,9 @@
 50747;ENI ENIMOV;45.6152860;13.7908860;;;Eni Fuel S.P.A.
 40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.
 24974;IP;45.9640212;12.6494279;;;Masutti Stefano
-25039;IP;45.8708578;12.5633743;;;
 27995;IP;45.8114000;13.0052800;;;De Paoli Silvio & C. S.N.C.
 49016;IP;46.0084830;13.4367940;;;V&C Carburanti S.N.C. di Mahmood Asad & C.
-39713;Total;45.9903730;12.8658910;;;Colledan Carlo e Soci S.N.C.
+49681;;45.9903730;12.8658910;;;
 7269;Q8 Easy;46.4203023;13.0210435;;;Servizi & Gestioni Italia S.R.L.
 29516;SMP;46.3895909;13.0260795;;;Smp Tolmezzo
 33192;Agip;46.4010866;13.0223111;;;Carboil S.A.S. di Romanini Ivan & C.
@@ -110,7 +108,6 @@
 4595;Agip;46.4155380;12.9280110;;;Gesticarb S.N.C. di Lucchini Gian Pietro e Luca Sonia
 44817;IP;45.8162259;13.5113628;;;M 2 S.A.S. di Savino Aldrigo & C.
 18571;Esso;45.8138160;13.5131410;;;Stazione di Servizio Esso F.lli Mininel di Mininel Andrea e C. S.N.C.
-29775;Agip;45.9428001;13.6230662;;;Diana Massimiliano
 23873;Q8;45.6816568;13.4170650;;;Servizi & Gestioni Italia S.R.L.
 43179;Esso;45.8835512;13.3084982;;;A.T.G S.A.S.di Marinig Andrea & C.
 51813;Q8;46.0080400;13.1214500;;;Q8
@@ -216,7 +213,6 @@
 37269;Esso;45.9380570;13.6027910;;;Lovisini Fulvio
 47014;Esso;45.9341470;13.6035740;;;Geff S.R.L.
 20739;Agip;45.9418170;12.6176260;;;Agip Alla Crose - Rotundo Giorgio
-34562;IP;45.9557300;12.8141360;;;S.I.A. Engineering Construction S.R.L.
 ;Agip;45.9408850;12.5948490;;;Agip
 24034;SMP;46.1596847;12.7079370;;;San Marco Petroli Distribuzione S.R.L.
 13109;Agip;45.8985020;12.5768410;;;Bertolo Mauro & C. S.N.C.
@@ -276,9 +272,8 @@
 36503;;46.0853205;13.0299877;;;Singh Nirmal
 50810;;46.0990686;13.1048508;;;Set Società a Responsabilità Limitata
 30719;IP;46.1007380;13.1728220;;;Singh Kulvir
-51577;;46.0239505;13.1923243;;;Kumar Rajinder
 27651;IP;45.8893323;13.0354500;;;Degano Cesare
-35710;;45.9320726;13.1464827;;;Coppino Mattia
+35710;Loro;45.9320726;13.1464827;;;Coppino Mattia
 28207;Tiemme Service;45.8920752;13.3780593;;;Tiemme Service S.A.S.
 37243;Tamoil;45.9659678;12.9448731;;;Snaidero Loris
 38130;Eni;45.9746479;13.3234364;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.
@@ -292,6 +287,7 @@
 22639;;46.0576759;12.6004949;;;Posocco Angelo
 22076;;45.8910720;12.6960963;;;Conad Grigoletti S.R.L.
 16868;IP;45.6821055;13.4053797;;;S.G. di Salmeri Dario & C. S.A.S.
+27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.
 42415;;45.8028100;13.2276200;;;Cantieri Marina San Giorgio S.p.A.
 52387;IP;46.0088700;13.3308100;;;Fuel Service S.A.S. di Valenti Mario & C.
 47169;Stazione di servizio GNP - Monfalcone;45.7922625;13.5601720;;;Gruppo Nord Petroli S.R.L.
@@ -303,21 +299,22 @@
 45333;Agip;46.4054953;13.2960821;;;Geff S.R.L.
 9917;IP;46.0705516;13.1966348;;;Stazione di Servizio Ip di Bacinello Alfio e Mauro S.N.C.
 52227;;45.8824578;13.2582772;;;Eni Fuel S.P.A.
-53727;Esso Sgonico;45.7185651;13.7299462;;;Alfamax S.a.s. di Ghiretti Andrea & Zorzin F.
+53727;ENILIVE;45.7185651;13.7299462;;;
 ;Eni;45.9648155;13.1923122;;;
 45246;Enilive;45.8342947;13.1939850;;;Geff S.R.L.
 ;Eni;46.0322127;12.7992259;;;
-;Eni;46.0461491;13.1962006;;;Rodaro Enzo & C. S.N.C.
+33531;Eni;46.0461491;13.1962006;;;Rodaro Enzo & C. S.N.C.
 ;Sadobre fuel;46.5099309;13.3413326;;;
-;Q8;45.9503944;12.6650431;;;
+;Q8;45.9503976;12.6650611;;;
+37002;;46.1220950;13.1887220;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.
 ;Eni;45.9223650;12.6376603;;;
 38618;59868;Eni;45.6648733;13.7674720;;;Enimoov S.p.A.
+57539;;45.6360456;13.8311275;;;
 38527;Tamoil;46.3984188;13.1671584;;;Sarni S.R.L.
 9002;Presani Marco;46.1000861;13.4423999;;;Servizi & Gestioni Italia S.R.L.
 53643;;46.1535669;13.2186863;;;Impianto Ip Tricesimo - Fuel Service S.A.S.
 ;Eni;45.9599951;12.5121236;;;Celotto Alejandra & C. S.A.S.
 ;Esso;45.9814650;12.6456981;;;
-;;45.9903683;12.8658414;;;
 ;;45.9705740;12.9884186;;;
 50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet
 34172;IP;45.8881689;13.3536673;;;
@@ -335,7 +332,7 @@
 15835;IP;45.9062284;12.8654772;;;Gazziola Celio Diego
 7262;Q8;45.9313921;12.8714185;;;Servizi & Gestioni Italia S.R.L.
 18022;Enilive;45.9247991;12.8737666;;;Luchin Alvario
-;Conad self 24h;45.9286299;12.8731831;;;
+;Conad;45.9286299;12.8731831;;;
 21140;IP;45.8976349;12.8230069;;;Falconi Annalisa
 28059;Esso;45.8063839;13.3907479;;;A. & B. S.A.S. di Alvaro Alessandro & C.
 26319;;46.2700321;12.3447215;;;Eugas S.R.L.
@@ -343,7 +340,7 @@
 11772;Q8;45.9178119;12.8661410;;;Servizi & Gestioni Italia S.R.L.
 21505;IP;46.0457107;12.8667227;;;Collaviti Gabriele
 ;Enilive;45.8595076;12.9280675;;;
-;Eni;45.8503053;12.8819763;;;
+;Enilive;45.8503053;12.8819763;;;
 ;Enilive;45.8951665;13.3092124;;;
 12660;Agip;45.8781722;12.7792418;;;Sottil Giovanni
 6023;Tamoil;45.8609664;12.7687538;;;Fiorenergy S.R.L.
@@ -367,9 +364,7 @@
 35330;;46.1000980;13.2062988;;;Stazione Eni di Mazza Giovanni
 ;Eni;45.9555204;12.4945187;;;Eni
 ;Enilive;45.7739387;13.0027119;;;
-;A.F. Petroli;45.9522490;12.6991919;;;
 36232;Stazione di servizio Costantin;45.9485076;12.7452559;;;Costantin Distribuzione e Servizi Srl
-4490;Noal Oil;45.9496893;12.7526472;;;Noaloil S.p.A.
 ;Conad;45.9729883;12.6160589;;;Conad
 40858;IP;46.0546117;13.2311691;;;Stazione di Servizio Fp di Fabrizio Pellizzari
 38811;Agip;46.0566485;13.2288645;;;Poci Hekuran
@@ -399,7 +394,7 @@
 38733;Eni;45.6285979;13.7815055;;;Radin Davide
 62339;Q8 2523 - Arba;46.1636778;12.7941761;;;Geff S.r.l.
 13872;Tamoil;46.0367069;13.2462681;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.
-45703;IP;46.0334327;13.2459891;;;Kumar Mohit
+45703;IP;46.0334327;13.2459987;;;Kumar Mohit
 38336;Esso;46.0641688;13.2125243;;;Gasoline di Andrea De Benedetti
 58569;56062 Udine;46.0875018;13.2331962;;;Enimoov S.p.A.
 47089;Tamoil Stazione di servizio 6234;45.6862770;13.7476441;;;T.D.M. S.r.l.
@@ -414,7 +409,6 @@
 40794;;45.9567014;12.8211571;;;Cst Service di Casotto Mauro & C. Snc
 48573;Q8 Easy;46.1165616;13.2239162;;;Servizi & Gestioni Italia S.R.L.
 ;IP;45.8437988;13.3263634;;;
-36240;Esso;45.6894528;13.1329477;;;Galasso Giorgio
 41120;IP;45.6836991;13.1195382;;;
 38629;Q8 GIT Fuel Service;45.6129507;13.8256064;;;GIT Fuel Service S.r.l.
 11914;Q8;46.0375611;13.2468934;;;Servizi & Gestioni Italia S.R.L.
@@ -443,14 +437,14 @@
 45161;Metano;46.0340387;13.2665014;;;Italmetano S.R.L.
 4355;IP;46.0162335;13.1478089;;;Jetrent S.R.L.
 40409;IP;46.1535841;13.2187083;;;Gaidaros di Bonopera Andrea
-25602;Agip;46.5646868;12.6712215;;;4R di Quattrer Robert
+51905;Eni 3090 - Sappada;46.5646868;12.6712215;;;Geff S.r.l..
 45261;IP;46.1912720;12.5639359;;;GEFF S.R.L.
 53066;Tamoil;45.7179015;13.0498053;;;T.D.M. S.R.L.
 45387;San Marco Petroli;45.7596253;13.0301780;;;Smp Latisana
 ;IP;45.7885438;13.0134847;;;
 ;Q8 Easy;45.7711961;13.0235748;;;Servizi & Gestioni Italia S.R.L.
 ;IP;45.7221243;13.0485697;;;Scer S.N.C. di Beccaro Bellino & C.
-;Esso;45.6716734;13.0911486;;;Galizio Giorgio & C. S.N.C. di Capelli Joel e Versolatto Simone
+;Esso;45.6716754;13.0911486;;;Galizio Giorgio & C. S.N.C. di Capelli Joel e Versolatto Simone
 ;Q8;45.7940051;13.0314788;;;Servizi & Gestioni Italia S.R.L.
 ;Enilive;45.6734672;13.0883730;;;
 ;IP;45.8077355;13.0946664;;;Zu.Pe. S.N.C. di Zuliani Maurizio & C.
@@ -483,13 +477,12 @@
 ;;46.1184722;13.2174634;;;
 ;;46.1500449;13.2202098;;;
 26623;IP;45.8062798;13.3559029;;;Dijust Salvore
-;;46.0240213;13.1924307;;;
+51577;Vega Carburanti;46.0240213;13.1924307;;;
 ;;46.0251739;13.1687120;;;
 ;Hera;46.0218272;13.2398279;;;HERA
 ;;46.0824451;13.1738044;;;
 ;Metano;46.0823935;13.1739843;;;
 30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.
-;;45.8503157;12.8819270;;;
 13020;San Marco Petroli;46.1146413;12.9575166;;;Bezzutti Paolo
 ;;46.1006797;13.1727153;;;
 ;Metano;46.1004662;13.1728971;;;
@@ -514,7 +507,6 @@
 ;;46.1049187;13.0935880;;;
 ;;46.0969594;13.0907262;;;
 ;;46.1095458;13.0902132;;;
-;Tamoil;46.1220572;13.1887398;;;
 ;;46.1046854;13.2294846;;;
 25251;Eni;45.9366354;12.6486875;;;Basso Antonio
 ;;46.0001260;13.2740277;;;
@@ -523,4 +515,7 @@
 ;Energyca;45.9437786;12.4625422;;;Cima Servizi S.R.L.
 ;Eni;45.8739726;12.9998807;;;
 37731;Tamoil;45.9687828;12.6155669;;;T.D.M. S.R.L.
+;IP;45.9558895;12.8142743;;;
+25039;IP;45.8709070;12.5637943;;;
+4490;Noal Oil;45.9497598;12.7525685;;;Noaloil S.p.A.
 50952;Eni;46.0645371;13.2120337;;;Favaro Giulio
