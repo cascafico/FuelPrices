@@ -15,7 +15,7 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated;00
 27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;GPL;0.854;Servito;20261222;08
 27995;IP;45.8114000;13.0052800;;;De Paoli Silvio & C. S.N.C.;GPL;0.818;Servito;20261224;08
 28291;Shell;45.6379173;13.8149834;;;;GPL;0.999;Servito;20261221;10
-28424;Esso;45.8991097;12.7330515;;;Del Col S.R.L.;GPL;0.859;Servito;20261222;08
+28424;Esso;45.8991097;12.7330515;;;Del Col S.R.L.;GPL;0.859;Servito;20261225;08
 30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;GPL;0.869;Servito;20261222;08
 30719;IP;46.1007380;13.1728220;;;Singh Kulvir;GPL;0.834;Servito;20261224;08
 31521;Vianello Luigi Gas;45.7693460;13.6467583;;;Vega Carburanti S.P.A.;GPL;0.859;Servito;20261224;08
@@ -33,10 +33,10 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated;00
 49018;IP;46.0586332;13.3828228;;;V & C Carburanti S.N.C.;GPL;0.824;Servito;20261222;08
 49681;;45.9903730;12.8658910;;;;GPL;0.859;Servito;20261223;08
 50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;GPL;0.814;Servito;20261224;08
-51155;IP;46.0970857;13.1972654;;;Virk Petrolio di Waseem Hayat;GPL;0.828;Servito;20261219;08
+51155;IP;46.0970857;13.1972654;;;Virk Petrolio di Waseem Hayat;GPL;0.828;Servito;20261225;08
 52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;GPL;0.849;Servito;20261223;08
 52227;;45.8824578;13.2582772;;;Eni Fuel S.P.A.;GPL;0.889;Servito;20261225;08
-52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;GPL;0.849;Servito;20261224;08
+52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;GPL;0.849;Servito;20261226;08
 53066;Tamoil;45.7179015;13.0498053;;;T.D.M. S.R.L.;GPL;0.839;Servito;20261224;08
 55592;Pv 53568;46.0826080;13.3927630;;;Gestioni Innovative Italia S.r.l..;GPL;0.831;Servito;20261223;08
 59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;GPL;0.849;Servito;20261224;08
@@ -47,6 +47,6 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated;00
 6987;IP;46.0396718;13.2529196;;;Jetrent S.R.L.;GPL;0.839;Servito;20261222;08
 7262;Q8;45.9313921;12.8714185;;;Servizi & Gestioni Italia S.R.L.;GPL;0.859;Servito;20261225;08
 7267;Q8easy;46.0897890;13.1448520;;;Servizi & Gestioni Italia S.R.L.;GPL;0.839;Servito;20261223;08
-7269;Q8 Easy;46.4203023;13.0210435;;;Servizi & Gestioni Italia S.R.L.;GPL;0.879;Servito;20261219;08
-7283;Q8;45.8223266;13.2149654;;;Servizi & Gestioni Italia S.R.L.;GPL;0.899;Servito;20261219;08
+7269;Q8 Easy;46.4203023;13.0210435;;;Servizi & Gestioni Italia S.R.L.;GPL;0.879;Servito;20261226;08
+7283;Q8;45.8223266;13.2149654;;;Servizi & Gestioni Italia S.R.L.;GPL;0.899;Servito;20261226;08
 7293;Q8 Easy;46.0230701;13.2724298;;;Servizi & Gestioni Italia S.R.L.;GPL;0.879;Servito;20261222;08
