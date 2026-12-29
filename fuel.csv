@@ -6,15 +6,15 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 10193;Esso;46.1525380;13.0089230;;;Ornella Michele;Supreme Diesel;2.329;Servito;20261224
 10193;Esso;46.1525380;13.0089230;;;Ornella Michele;Supreme Diesel;2.329;SelfService;20261224
 10355;Eni Station;46.1092319;12.8885239;;;;Benzina;1.869;SelfService;20261226
-10355;Eni Station;46.1092319;12.8885239;;;;Benzina;2.079;Servito;20261224
+10355;Eni Station;46.1092319;12.8885239;;;;Benzina;2.079;Servito;20261227
 10355;Eni Station;46.1092319;12.8885239;;;;Blue Diesel;2.239;SelfService;20261226
-10355;Eni Station;46.1092319;12.8885239;;;;Blue Diesel;2.449;Servito;20261224
-10355;Eni Station;46.1092319;12.8885239;;;;Blue Super;2.039;SelfService;20261224
+10355;Eni Station;46.1092319;12.8885239;;;;Blue Diesel;2.449;Servito;20261227
+10355;Eni Station;46.1092319;12.8885239;;;;Blue Super;2.039;SelfService;20261227
 10355;Eni Station;46.1092319;12.8885239;;;;Blue Super;2.249;Servito;20261226
 10355;Eni Station;46.1092319;12.8885239;;;;GPL;0.809;Servito;20261226
 10355;Eni Station;46.1092319;12.8885239;;;;GPL;0.809;SelfService;20261226
 10355;Eni Station;46.1092319;12.8885239;;;;Gasolio;2.129;SelfService;20261226
-10355;Eni Station;46.1092319;12.8885239;;;;Gasolio;2.339;Servito;20261224
+10355;Eni Station;46.1092319;12.8885239;;;;Gasolio;2.339;Servito;20261227
 10819;Agip;45.9615074;12.9890621;;;Fratelli Sambucco S.N.C.;Benzina;1.875;SelfService;20261226
 10819;Agip;45.9615074;12.9890621;;;Fratelli Sambucco S.N.C.;Benzina;2.095;Servito;20261226
 10819;Agip;45.9615074;12.9890621;;;Fratelli Sambucco S.N.C.;Blue Diesel;2.235;SelfService;20261226
@@ -26,8 +26,8 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 10954;Esso;46.0491787;13.2484968;;;Bn di Bressan Gianni & C. S.A.S.;Benzina;1.889;SelfService;20261224
 10954;Esso;46.0491787;13.2484968;;;Bn di Bressan Gianni & C. S.A.S.;Gasolio Premium;2.299;SelfService;20261224
 10954;Esso;46.0491787;13.2484968;;;Bn di Bressan Gianni & C. S.A.S.;Gasolio;2.119;SelfService;20261224
-10977;;45.9887044;13.3760320;;;Maurizio Mauri;Benzina;1.879;Servito;20261221
-10977;;45.9887044;13.3760320;;;Maurizio Mauri;Gasolio;2.179;Servito;20261221
+10977;;45.9887044;13.3760320;;;Maurizio Mauri;Benzina;1.879;Servito;20261228
+10977;;45.9887044;13.3760320;;;Maurizio Mauri;Gasolio;2.179;Servito;20261228
 11076;;46.1048317;13.0935962;;;Stazione Eni di Mazza Giovanni;Benzina;1.870;SelfService;20261221
 11076;;46.1048317;13.0935962;;;Stazione Eni di Mazza Giovanni;Benzina;2.080;Servito;20261221
 11076;;46.1048317;13.0935962;;;Stazione Eni di Mazza Giovanni;Blue Diesel;2.300;SelfService;20261221
@@ -96,9 +96,9 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 12383;Q8;46.1118909;13.0310080;;;D'Angelo Ivan;GPL;0.849;Servito;20261224
 12383;Q8;46.1118909;13.0310080;;;D'Angelo Ivan;Gasolio;2.159;SelfService;20261224
 12383;Q8;46.1118909;13.0310080;;;D'Angelo Ivan;Hi-Q Diesel;2.679;SelfService;20261224
-13037;;46.1153888;13.5053418;;;Terlicher Antonio & C. S.N.C.;Benzina;1.875;SelfService;20261225
-13037;;46.1153888;13.5053418;;;Terlicher Antonio & C. S.N.C.;Blue Diesel;2.235;SelfService;20261225
-13037;;46.1153888;13.5053418;;;Terlicher Antonio & C. S.N.C.;Gasolio;2.135;SelfService;20261225
+13037;;46.1153888;13.5053418;;;Terlicher Antonio & C. S.N.C.;Benzina;1.875;SelfService;20261227
+13037;;46.1153888;13.5053418;;;Terlicher Antonio & C. S.N.C.;Blue Diesel;2.235;SelfService;20261227
+13037;;46.1153888;13.5053418;;;Terlicher Antonio & C. S.N.C.;Gasolio;2.135;SelfService;20261227
 13109;Agip;45.8985020;12.5768410;;;Bertolo Mauro & C. S.N.C.;Benzina;1.870;SelfService;20261224
 13109;Agip;45.8985020;12.5768410;;;Bertolo Mauro & C. S.N.C.;Benzina;2.080;Servito;20261224
 13109;Agip;45.8985020;12.5768410;;;Bertolo Mauro & C. S.N.C.;Blue Diesel;2.300;SelfService;20261224
@@ -106,11 +106,11 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 13109;Agip;45.8985020;12.5768410;;;Bertolo Mauro & C. S.N.C.;GPL;0.849;Servito;20261224
 13109;Agip;45.8985020;12.5768410;;;Bertolo Mauro & C. S.N.C.;Gasolio;2.130;SelfService;20261224
 13109;Agip;45.8985020;12.5768410;;;Bertolo Mauro & C. S.N.C.;Gasolio;2.340;Servito;20261224
-13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Benzina;1.870;SelfService;20261225
+13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Benzina;1.870;SelfService;20261228
 13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Benzina;2.080;Servito;20261226
-13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Blue Diesel;2.230;SelfService;20261225
+13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Blue Diesel;2.230;SelfService;20261228
 13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Blue Diesel;2.440;Servito;20261226
-13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Gasolio;2.130;SelfService;20261225
+13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Gasolio;2.130;SelfService;20261228
 13135;Agip;46.1605480;12.6858900;;;Del Mistro Giannina In Cristofoli;Gasolio;2.340;Servito;20261226
 13681;Agip;45.9777330;12.5748810;;;Fontanagomme di Del Ben Cristian & Carpene' Marinella S.N.C.;Benzina;1.870;SelfService;20261224
 13681;Agip;45.9777330;12.5748810;;;Fontanagomme di Del Ben Cristian & Carpene' Marinella S.N.C.;Blue Diesel;2.559;SelfService;20261224
@@ -119,10 +119,10 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 13689;Eni;45.9459880;12.9767420;;;Pituello Stefano;Blue Diesel;2.230;SelfService;20261224
 13689;Eni;45.9459880;12.9767420;;;Pituello Stefano;GPL;0.879;Servito;20261224
 13689;Eni;45.9459880;12.9767420;;;Pituello Stefano;Gasolio;2.130;SelfService;20261224
-13865;;46.1581040;13.2437564;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Benzina;1.879;Servito;20261224
-13865;;46.1581040;13.2437564;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Gasolio;2.139;Servito;20261224
-13872;Tamoil;46.0367069;13.2462681;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Benzina;1.879;Servito;20261220
-13872;Tamoil;46.0367069;13.2462681;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Gasolio;2.139;Servito;20261220
+13865;;46.1581040;13.2437564;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Benzina;1.879;Servito;20261228
+13865;;46.1581040;13.2437564;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Gasolio;2.139;Servito;20261228
+13872;Tamoil;46.0367069;13.2462681;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Benzina;1.879;Servito;20261227
+13872;Tamoil;46.0367069;13.2462681;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Gasolio;2.139;Servito;20261227
 13942;Esso;45.6383374;13.8156217;;;De Cleva e Bernardini di De Cleva Paolo & C. S.A.S.;Benzina;1.939;Servito;20261223
 13942;Esso;45.6383374;13.8156217;;;De Cleva e Bernardini di De Cleva Paolo & C. S.A.S.;Benzina;1.939;SelfService;20261223
 13942;Esso;45.6383374;13.8156217;;;De Cleva e Bernardini di De Cleva Paolo & C. S.A.S.;Gasolio Premium;2.379;Servito;20261223
@@ -141,12 +141,12 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 14643;Agip;46.0268256;12.9372198;;;Da Angela di Fabris Giacomino & C. - S.A.S.;Benzina;1.870;SelfService;20261226
 14643;Agip;46.0268256;12.9372198;;;Da Angela di Fabris Giacomino & C. - S.A.S.;Blue Diesel;2.230;SelfService;20261226
 14643;Agip;46.0268256;12.9372198;;;Da Angela di Fabris Giacomino & C. - S.A.S.;Gasolio;2.130;SelfService;20261226
-14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Benzina;1.919;Servito;20261224
-14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Benzina;1.919;SelfService;20261224
-14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Gasolio artico;2.161;Servito;20261224
-14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Gasolio artico;2.161;SelfService;20261224
-14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Gasolio;2.161;Servito;20261224
-14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Gasolio;2.161;SelfService;20261224
+14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Benzina;1.919;Servito;20261228
+14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Benzina;1.919;SelfService;20261228
+14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Gasolio artico;2.161;Servito;20261228
+14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Gasolio artico;2.161;SelfService;20261228
+14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Gasolio;2.161;Servito;20261228
+14798;Esso;46.4162521;12.9191631;;;Centro Auto di Polonia Valerio;Gasolio;2.161;SelfService;20261228
 14884;Q8;46.3726235;13.0648358;;;Area di Servizio Shell di Marta Ivan & C. S.A.S.;Benzina;1.879;Servito;20261224
 14884;Q8;46.3726235;13.0648358;;;Area di Servizio Shell di Marta Ivan & C. S.A.S.;Benzina;1.879;SelfService;20261224
 14884;Q8;46.3726235;13.0648358;;;Area di Servizio Shell di Marta Ivan & C. S.A.S.;GPL;0.879;Servito;20261224
@@ -191,32 +191,32 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 17483;IP;46.0015368;13.2066810;;;;Benzina;2.129;Servito;20261224
 17483;IP;46.0015368;13.2066810;;;;Gasolio;2.119;SelfService;20261224
 17483;IP;46.0015368;13.2066810;;;;Gasolio;2.369;Servito;20261224
-17552;Esso;46.0908191;13.4158393;;;Superfast Esso di Roiatti Roberto & C. S.A.S.;Benzina;1.899;Servito;20261222
-17552;Esso;46.0908191;13.4158393;;;Superfast Esso di Roiatti Roberto & C. S.A.S.;Gasolio Premium;2.309;Servito;20261222
-17552;Esso;46.0908191;13.4158393;;;Superfast Esso di Roiatti Roberto & C. S.A.S.;Gasolio artico;2.309;Servito;20261222
-17552;Esso;46.0908191;13.4158393;;;Superfast Esso di Roiatti Roberto & C. S.A.S.;Gasolio;2.139;Servito;20261222
+17552;Esso;46.0908191;13.4158393;;;Superfast Esso di Roiatti Roberto & C. S.A.S.;Benzina;1.899;Servito;20261228
+17552;Esso;46.0908191;13.4158393;;;Superfast Esso di Roiatti Roberto & C. S.A.S.;Gasolio Premium;2.309;Servito;20261228
+17552;Esso;46.0908191;13.4158393;;;Superfast Esso di Roiatti Roberto & C. S.A.S.;Gasolio artico;2.309;Servito;20261228
+17552;Esso;46.0908191;13.4158393;;;Superfast Esso di Roiatti Roberto & C. S.A.S.;Gasolio;2.139;Servito;20261228
 17626;Agip;46.0092430;13.2533310;;;Moschione Loris;Benzina;1.880;SelfService;20261224
 17626;Agip;46.0092430;13.2533310;;;Moschione Loris;Blue Diesel;2.240;SelfService;20261224
 17626;Agip;46.0092430;13.2533310;;;Moschione Loris;Gasolio;2.140;SelfService;20261224
 17626;Agip;46.0092430;13.2533310;;;Moschione Loris;HVOlution;2.140;SelfService;20261224
 18569;Metano;45.9742819;12.6296701;;;Medunagas - S.R.L.;Metano;2.299;Servito;20261226
-18571;Esso;45.8138160;13.5131410;;;Stazione di Servizio Esso F.lli Mininel di Mininel Andrea e C. S.N.C.;Benzina;1.889;SelfService;20261224
-18571;Esso;45.8138160;13.5131410;;;Stazione di Servizio Esso F.lli Mininel di Mininel Andrea e C. S.N.C.;Gasolio Premium;2.399;SelfService;20261224
-18571;Esso;45.8138160;13.5131410;;;Stazione di Servizio Esso F.lli Mininel di Mininel Andrea e C. S.N.C.;Gasolio;2.149;SelfService;20261224
+18571;Esso;45.8138160;13.5131410;;;Stazione di Servizio Esso F.lli Mininel di Mininel Andrea e C. S.N.C.;Benzina;1.889;SelfService;20261228
+18571;Esso;45.8138160;13.5131410;;;Stazione di Servizio Esso F.lli Mininel di Mininel Andrea e C. S.N.C.;Gasolio Premium;2.399;SelfService;20261228
+18571;Esso;45.8138160;13.5131410;;;Stazione di Servizio Esso F.lli Mininel di Mininel Andrea e C. S.N.C.;Gasolio;2.149;SelfService;20261228
 19094;Esso;46.0741675;13.2042946;;;Grattoni Nicola & C. S.A.S.;Benzina;1.889;SelfService;20261224
 19094;Esso;46.0741675;13.2042946;;;Grattoni Nicola & C. S.A.S.;Gasolio Premium;2.269;SelfService;20261224
 19094;Esso;46.0741675;13.2042946;;;Grattoni Nicola & C. S.A.S.;Gasolio;2.119;SelfService;20261224
-20182;IP;45.9791600;12.8011970;;;Sellan Pietro;Benzina;1.899;Servito;20261221
-20182;IP;45.9791600;12.8011970;;;Sellan Pietro;Gasolio;2.139;Servito;20261221
+20182;IP;45.9791600;12.8011970;;;Sellan Pietro;Benzina;1.899;Servito;20261228
+20182;IP;45.9791600;12.8011970;;;Sellan Pietro;Gasolio;2.139;Servito;20261228
 20487;Api;46.2594462;13.1022099;;;Mi.Xo. di Xotto Michele;Benzina;1.849;SelfService;20261224
 20487;Api;46.2594462;13.1022099;;;Mi.Xo. di Xotto Michele;Benzina;2.049;Servito;20261224
 20487;Api;46.2594462;13.1022099;;;Mi.Xo. di Xotto Michele;Gasolio artico;2.119;SelfService;20261224
 20487;Api;46.2594462;13.1022099;;;Mi.Xo. di Xotto Michele;Gasolio artico;2.319;Servito;20261224
 20487;Api;46.2594462;13.1022099;;;Mi.Xo. di Xotto Michele;Gasolio;2.119;SelfService;20261224
 20487;Api;46.2594462;13.1022099;;;Mi.Xo. di Xotto Michele;Gasolio;2.319;Servito;20261224
-20739;Agip;45.9418170;12.6176260;;;Agip Alla Crose - Rotundo Giorgio;Benzina;1.870;SelfService;20261224
-20739;Agip;45.9418170;12.6176260;;;Agip Alla Crose - Rotundo Giorgio;Blue Diesel;2.230;SelfService;20261224
-20739;Agip;45.9418170;12.6176260;;;Agip Alla Crose - Rotundo Giorgio;Gasolio;2.130;SelfService;20261224
+20739;Agip;45.9418170;12.6176260;;;Agip Alla Crose - Rotundo Giorgio;Benzina;1.870;SelfService;20261228
+20739;Agip;45.9418170;12.6176260;;;Agip Alla Crose - Rotundo Giorgio;Blue Diesel;2.230;SelfService;20261228
+20739;Agip;45.9418170;12.6176260;;;Agip Alla Crose - Rotundo Giorgio;Gasolio;2.130;SelfService;20261228
 21007;Agip;46.0145705;13.3879856;;;Autofficina di Chiappo Fausto;Benzina;1.870;SelfService;20261226
 21007;Agip;46.0145705;13.3879856;;;Autofficina di Chiappo Fausto;Benzina;2.080;Servito;20261226
 21007;Agip;46.0145705;13.3879856;;;Autofficina di Chiappo Fausto;Blue Diesel;2.230;SelfService;20261226
@@ -225,12 +225,12 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 21007;Agip;46.0145705;13.3879856;;;Autofficina di Chiappo Fausto;Blue Super;2.230;Servito;20261226
 21007;Agip;46.0145705;13.3879856;;;Autofficina di Chiappo Fausto;Gasolio;2.130;SelfService;20261226
 21007;Agip;46.0145705;13.3879856;;;Autofficina di Chiappo Fausto;Gasolio;2.340;Servito;20261226
-21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Benzina;1.879;Servito;20261224
-21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Benzina;1.879;SelfService;20261224
-21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Gasolio;2.159;Servito;20261224
-21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Gasolio;2.159;SelfService;20261224
-21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Supreme Diesel;2.279;Servito;20261224
-21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Supreme Diesel;2.279;SelfService;20261224
+21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Benzina;1.879;Servito;20261228
+21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Benzina;1.879;SelfService;20261228
+21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Gasolio;2.159;Servito;20261228
+21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Gasolio;2.159;SelfService;20261228
+21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Supreme Diesel;2.279;Servito;20261228
+21028;Esso;46.1600694;13.2107919;;;Sostero fratelli S.N.C. di Sostero Marco & Massimo;Supreme Diesel;2.279;SelfService;20261228
 21064;Agip;45.9091920;12.5430560;;;Hoxha Bledar;Benzina;1.875;SelfService;20261226
 21064;Agip;45.9091920;12.5430560;;;Hoxha Bledar;Gasolio;2.135;SelfService;20261226
 21433;Ip;45.9501650;13.4752040;;;Zorgniotti & Piu di Zorgniotti Oscar & C. S.A.S.;Benzina;1.899;SelfService;20261222
@@ -241,21 +241,21 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 21505;IP;46.0457107;12.8667227;;;Collaviti Gabriele;Benzina;1.889;SelfService;20261223
 21505;IP;46.0457107;12.8667227;;;Collaviti Gabriele;Gasolio;2.179;Servito;20261223
 21505;IP;46.0457107;12.8667227;;;Collaviti Gabriele;Gasolio;2.179;SelfService;20261223
-21544;Delle Vedove;45.9503343;12.6957369;;;Val.Gre.Ca. S.R.L.;Benzina;1.839;SelfService;20261224
-21544;Delle Vedove;45.9503343;12.6957369;;;Val.Gre.Ca. S.R.L.;GPL;0.859;Servito;20261224
-21544;Delle Vedove;45.9503343;12.6957369;;;Val.Gre.Ca. S.R.L.;Gasolio speciale;2.199;SelfService;20261224
-21544;Delle Vedove;45.9503343;12.6957369;;;Val.Gre.Ca. S.R.L.;Gasolio;2.099;SelfService;20261224
+21544;Delle Vedove;45.9503343;12.6957369;;;Val.Gre.Ca. S.R.L.;Benzina;1.839;SelfService;20261227
+21544;Delle Vedove;45.9503343;12.6957369;;;Val.Gre.Ca. S.R.L.;GPL;0.859;Servito;20261227
+21544;Delle Vedove;45.9503343;12.6957369;;;Val.Gre.Ca. S.R.L.;Gasolio speciale;2.199;SelfService;20261227
+21544;Delle Vedove;45.9503343;12.6957369;;;Val.Gre.Ca. S.R.L.;Gasolio;2.099;SelfService;20261227
 22355;Q8;45.8942165;12.5564490;;;Servizi & Gestioni Italia S.R.L.;Benzina;1.839;SelfService;20261222
 22355;Q8;45.8942165;12.5564490;;;Servizi & Gestioni Italia S.R.L.;Gasolio;2.119;SelfService;20261222
-22395;Esso;45.8022884;13.5474056;;;Bm Servizi S.A.S. di Tacchetto Bryan e Brienza Michele;Benzina;1.889;SelfService;20261224
-22395;Esso;45.8022884;13.5474056;;;Bm Servizi S.A.S. di Tacchetto Bryan e Brienza Michele;Gasolio Premium;2.289;SelfService;20261224
-22395;Esso;45.8022884;13.5474056;;;Bm Servizi S.A.S. di Tacchetto Bryan e Brienza Michele;Gasolio;2.169;SelfService;20261224
+22395;Esso;45.8022884;13.5474056;;;Bm Servizi S.A.S. di Tacchetto Bryan e Brienza Michele;Benzina;1.889;SelfService;20261228
+22395;Esso;45.8022884;13.5474056;;;Bm Servizi S.A.S. di Tacchetto Bryan e Brienza Michele;Gasolio Premium;2.289;SelfService;20261228
+22395;Esso;45.8022884;13.5474056;;;Bm Servizi S.A.S. di Tacchetto Bryan e Brienza Michele;Gasolio;2.169;SelfService;20261228
 22903;Tamoil;45.9973340;12.9681160;;;Porfido S.N.C. di Porfido Claudio & C.;Benzina;1.869;Servito;20261221
 22903;Tamoil;45.9973340;12.9681160;;;Porfido S.N.C. di Porfido Claudio & C.;Gasolio;2.119;Servito;20261221
-23426;Esso;46.1095345;13.0901780;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Benzina;1.869;Servito;20261219
-23426;Esso;46.1095345;13.0901780;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Benzina;1.869;SelfService;20261219
-23426;Esso;46.1095345;13.0901780;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio;2.129;Servito;20261219
-23426;Esso;46.1095345;13.0901780;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio;2.129;SelfService;20261219
+23426;Esso;46.1095345;13.0901780;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Benzina;1.869;Servito;20261228
+23426;Esso;46.1095345;13.0901780;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Benzina;1.869;SelfService;20261228
+23426;Esso;46.1095345;13.0901780;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio;2.129;Servito;20261228
+23426;Esso;46.1095345;13.0901780;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio;2.129;SelfService;20261228
 23443;Q8 Easy;46.0941596;13.2250342;;;Servizi & Gestioni Italia S.R.L.;Benzina;1.849;SelfService;20261223
 23443;Q8 Easy;46.0941596;13.2250342;;;Servizi & Gestioni Italia S.R.L.;Gasolio;2.099;SelfService;20261223
 23802;IP;45.8478419;13.2127584;;;Stazione di Servizio di Tavaris Stefano;Benzina;1.819;Servito;20261223
@@ -263,30 +263,30 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 23802;IP;45.8478419;13.2127584;;;Stazione di Servizio di Tavaris Stefano;Gasolio;2.099;Servito;20261223
 23873;Q8;45.6816568;13.4170650;;;Servizi & Gestioni Italia S.R.L.;Benzina;1.869;SelfService;20261226
 23873;Q8;45.6816568;13.4170650;;;Servizi & Gestioni Italia S.R.L.;Gasolio;2.129;SelfService;20261226
-24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Benzina speciale;2.169;Servito;20261222
-24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Benzina;1.849;SelfService;20261222
-24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Benzina;1.949;Servito;20261222
-24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Gasolio speciale;2.259;SelfService;20261222
-24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Gasolio speciale;2.359;Servito;20261222
-24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Gasolio;2.099;SelfService;20261222
-24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Gasolio;2.199;Servito;20261222
-24846;Esso;45.9734988;13.3961129;;;B & T S.N.C. di Bonessi M. & C.;Benzina;1.899;SelfService;20261222
-24846;Esso;45.9734988;13.3961129;;;B & T S.N.C. di Bonessi M. & C.;Gasolio;2.129;SelfService;20261222
+24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Benzina speciale;2.169;Servito;20261228
+24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Benzina;1.849;SelfService;20261228
+24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Benzina;1.949;Servito;20261228
+24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Gasolio speciale;2.259;SelfService;20261228
+24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Gasolio speciale;2.359;Servito;20261228
+24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Gasolio;2.099;SelfService;20261228
+24421;KV;46.1181509;13.2173907;;;Vanello Eugenio & Figli S.P.A;Gasolio;2.199;Servito;20261228
+24846;Esso;45.9734988;13.3961129;;;B & T S.N.C. di Bonessi M. & C.;Benzina;1.899;SelfService;20261228
+24846;Esso;45.9734988;13.3961129;;;B & T S.N.C. di Bonessi M. & C.;Gasolio;2.129;SelfService;20261228
 24883;SMP;45.9386935;12.4973751;;;Sanson Alessandro;Benzina;1.879;Servito;20261224
 24883;SMP;45.9386935;12.4973751;;;Sanson Alessandro;Benzina;1.879;SelfService;20261224
 24883;SMP;45.9386935;12.4973751;;;Sanson Alessandro;Gasolio;2.119;Servito;20261224
 24883;SMP;45.9386935;12.4973751;;;Sanson Alessandro;Gasolio;2.119;SelfService;20261224
-24974;IP;45.9640212;12.6494279;;;Masutti Stefano;Benzina;1.949;SelfService;20261224
-24974;IP;45.9640212;12.6494279;;;Masutti Stefano;Benzina;2.349;Servito;20261224
-24974;IP;45.9640212;12.6494279;;;Masutti Stefano;Gasolio;2.159;SelfService;20261224
-24974;IP;45.9640212;12.6494279;;;Masutti Stefano;Gasolio;2.559;Servito;20261224
+24974;IP;45.9640212;12.6494279;;;Masutti Stefano;Benzina;1.949;SelfService;20261228
+24974;IP;45.9640212;12.6494279;;;Masutti Stefano;Benzina;2.349;Servito;20261228
+24974;IP;45.9640212;12.6494279;;;Masutti Stefano;Gasolio;2.159;SelfService;20261228
+24974;IP;45.9640212;12.6494279;;;Masutti Stefano;Gasolio;2.559;Servito;20261228
 25027;IP;46.0859271;13.2169778;;;Pallini Maurizio;Benzina;1.879;Servito;20261224
 25027;IP;46.0859271;13.2169778;;;Pallini Maurizio;Gasolio;2.119;Servito;20261224
-25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Benzina;1.870;SelfService;20261225
+25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Benzina;1.870;SelfService;20261228
 25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Benzina;2.090;Servito;20261226
-25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Blu Diesel Alpino;2.230;SelfService;20261225
+25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Blu Diesel Alpino;2.230;SelfService;20261228
 25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Blu Diesel Alpino;2.450;Servito;20261226
-25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Gasolio Alpino;2.130;SelfService;20261225
+25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Gasolio Alpino;2.130;SelfService;20261228
 25251;Eni;45.9366354;12.6486875;;;Basso Antonio;Gasolio Alpino;2.350;Servito;20261226
 25251;Eni;45.9366354;12.6486875;;;Basso Antonio;HVOlution;2.180;SelfService;20261223
 25251;Eni;45.9366354;12.6486875;;;Basso Antonio;HVOlution;2.400;Servito;20261224
@@ -299,12 +299,12 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 25395;Total;45.9922949;12.5450867;;;Eredi Della Gaspera Graziano S.N.C. di Della Gaspera Beatrice & C.;Excellium diesel;2.209;SelfService;20261224
 25395;Total;45.9922949;12.5450867;;;Eredi Della Gaspera Graziano S.N.C. di Della Gaspera Beatrice & C.;Gasolio;2.109;Servito;20261224
 25395;Total;45.9922949;12.5450867;;;Eredi Della Gaspera Graziano S.N.C. di Della Gaspera Beatrice & C.;Gasolio;2.109;SelfService;20261224
-25825;IP;45.9498038;12.8823024;;;Ip Services S.R.L.;Benzina;1.819;SelfService;20261226
-25825;IP;45.9498038;12.8823024;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261226
-25828;IP;46.0001630;13.2741670;;;Ip Services S.R.L.;Benzina;1.829;SelfService;20261226
-25828;IP;46.0001630;13.2741670;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261226
-25829;IP matic;46.0788874;13.2348679;;;Ip Services S.R.L.;Benzina;1.829;SelfService;20261226
-25829;IP matic;46.0788874;13.2348679;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261226
+25825;IP;45.9498038;12.8823024;;;Ip Services S.R.L.;Benzina;1.819;SelfService;20261227
+25825;IP;45.9498038;12.8823024;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261227
+25828;IP;46.0001630;13.2741670;;;Ip Services S.R.L.;Benzina;1.829;SelfService;20261227
+25828;IP;46.0001630;13.2741670;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261227
+25829;IP matic;46.0788874;13.2348679;;;Ip Services S.R.L.;Benzina;1.829;SelfService;20261227
+25829;IP matic;46.0788874;13.2348679;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261227
 25885;Agip;45.8413420;13.0970550;;;Zanini Milvia;Benzina;1.880;SelfService;20261224
 25885;Agip;45.8413420;13.0970550;;;Zanini Milvia;Benzina;2.090;Servito;20261224
 25885;Agip;45.8413420;13.0970550;;;Zanini Milvia;Blue Diesel;2.300;SelfService;20261224
@@ -316,13 +316,13 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 26161;;45.9297759;12.7347170;;;Autolavaggi B.M. di Borean Tiberio & C. S.N.C.;Benzina;1.881;SelfService;20261224
 26161;;45.9297759;12.7347170;;;Autolavaggi B.M. di Borean Tiberio & C. S.N.C.;Gasolio;2.097;Servito;20261224
 26161;;45.9297759;12.7347170;;;Autolavaggi B.M. di Borean Tiberio & C. S.N.C.;Gasolio;2.097;SelfService;20261224
-26173;;45.9729703;12.6136243;;;S.G.S. S.R.L.;Benzina;1.808;SelfService;20261224
-26173;;45.9729703;12.6136243;;;S.G.S. S.R.L.;GPL;0.828;Servito;20261224
-26173;;45.9729703;12.6136243;;;S.G.S. S.R.L.;Gasolio;2.058;SelfService;20261224
-26568;Oil Italia;46.3629018;13.1354547;;;Oil Italia S.R.L.;Benzina;1.879;Servito;20261226
-26568;Oil Italia;46.3629018;13.1354547;;;Oil Italia S.R.L.;Benzina;1.879;SelfService;20261226
-26568;Oil Italia;46.3629018;13.1354547;;;Oil Italia S.R.L.;Gasolio;2.139;Servito;20261226
-26568;Oil Italia;46.3629018;13.1354547;;;Oil Italia S.R.L.;Gasolio;2.139;SelfService;20261226
+26173;;45.9729703;12.6136243;;;S.G.S. S.R.L.;Benzina;1.808;SelfService;20261228
+26173;;45.9729703;12.6136243;;;S.G.S. S.R.L.;GPL;0.828;Servito;20261228
+26173;;45.9729703;12.6136243;;;S.G.S. S.R.L.;Gasolio;2.058;SelfService;20261228
+26568;Oil Italia;46.3629018;13.1354547;;;Oil Italia S.R.L.;Benzina;1.879;Servito;20261227
+26568;Oil Italia;46.3629018;13.1354547;;;Oil Italia S.R.L.;Benzina;1.879;SelfService;20261227
+26568;Oil Italia;46.3629018;13.1354547;;;Oil Italia S.R.L.;Gasolio;2.139;Servito;20261227
+26568;Oil Italia;46.3629018;13.1354547;;;Oil Italia S.R.L.;Gasolio;2.139;SelfService;20261227
 26915;Q8;46.0855850;12.9563570;;;Gaspardo Silvano & Serafini S.N.C.;Benzina;1.879;SelfService;20261224
 26915;Q8;46.0855850;12.9563570;;;Gaspardo Silvano & Serafini S.N.C.;Benzina;2.049;Servito;20261224
 26915;Q8;46.0855850;12.9563570;;;Gaspardo Silvano & Serafini S.N.C.;GPL;0.849;Servito;20261224
@@ -340,10 +340,10 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 27651;IP;45.8893323;13.0354500;;;Degano Cesare;GPL;0.828;Servito;20261224
 27651;IP;45.8893323;13.0354500;;;Degano Cesare;Gasolio;2.109;Servito;20261224
 27651;IP;45.8893323;13.0354500;;;Degano Cesare;Gasolio;2.109;SelfService;20261224
-27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;Benzina;1.834;SelfService;20261222
-27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;GPL;0.854;Servito;20261222
-27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;Gasolio speciale;2.194;SelfService;20261222
-27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;Gasolio;2.094;SelfService;20261222
+27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;Benzina;1.834;SelfService;20261227
+27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;GPL;0.854;Servito;20261227
+27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;Gasolio speciale;2.194;SelfService;20261227
+27689;;45.9521858;12.6992696;;;A.F.B. Petroli S.R.L.;Gasolio;2.094;SelfService;20261227
 27995;IP;45.8114000;13.0052800;;;De Paoli Silvio & C. S.N.C.;Benzina;1.839;Servito;20261224
 27995;IP;45.8114000;13.0052800;;;De Paoli Silvio & C. S.N.C.;Benzina;1.839;SelfService;20261224
 27995;IP;45.8114000;13.0052800;;;De Paoli Silvio & C. S.N.C.;GPL;0.818;Servito;20261224
@@ -361,69 +361,75 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 28291;Shell;45.6379173;13.8149834;;;;Diesel Shell V Power;2.348;Servito;20261221
 28291;Shell;45.6379173;13.8149834;;;;GPL;0.999;Servito;20261221
 28291;Shell;45.6379173;13.8149834;;;;Gasolio;2.198;Servito;20261221
-28424;Esso;45.8991097;12.7330515;;;Del Col S.R.L.;Benzina;1.899;SelfService;20261224
-28424;Esso;45.8991097;12.7330515;;;Del Col S.R.L.;GPL;0.859;Servito;20261225
-28424;Esso;45.8991097;12.7330515;;;Del Col S.R.L.;Gasolio;2.119;SelfService;20261224
+28424;Esso;45.8991097;12.7330515;;;Del Col S.R.L.;Benzina;1.899;SelfService;20261227
+28424;Esso;45.8991097;12.7330515;;;Del Col S.R.L.;GPL;0.859;Servito;20261228
+28424;Esso;45.8991097;12.7330515;;;Del Col S.R.L.;Gasolio;2.119;SelfService;20261227
 28866;Eni;45.9019553;13.2576266;;;;Benzina;1.879;SelfService;20261221
 28866;Eni;45.9019553;13.2576266;;;;Benzina;2.089;Servito;20261221
 28866;Eni;45.9019553;13.2576266;;;;Blue Diesel;2.239;SelfService;20261221
 28866;Eni;45.9019553;13.2576266;;;;Blue Diesel;2.449;Servito;20261221
 28866;Eni;45.9019553;13.2576266;;;;Gasolio;2.139;SelfService;20261221
 28866;Eni;45.9019553;13.2576266;;;;Gasolio;2.349;Servito;20261221
-29278;IP matic;45.8610524;13.4829701;;;Ip Services S.R.L.;Benzina;1.839;SelfService;20261226
-29278;IP matic;45.8610524;13.4829701;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261226
-29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Benzina speciale;2.279;Servito;20261222
-29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Benzina;1.879;SelfService;20261222
-29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Benzina;1.979;Servito;20261222
-29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Gasolio speciale;2.459;Servito;20261222
-29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Gasolio;2.159;SelfService;20261222
-29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Gasolio;2.259;Servito;20261222
-30039;OIL;45.8177495;13.4377002;;;Azzalini Mario & C. - S.A.S.;Benzina;1.857;Servito;20261226
-30039;OIL;45.8177495;13.4377002;;;Azzalini Mario & C. - S.A.S.;Benzina;1.857;SelfService;20261226
-30039;OIL;45.8177495;13.4377002;;;Azzalini Mario & C. - S.A.S.;Gasolio;2.117;Servito;20261226
-30039;OIL;45.8177495;13.4377002;;;Azzalini Mario & C. - S.A.S.;Gasolio;2.117;SelfService;20261226
-30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.;Benzina;1.870;SelfService;20261224
-30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.;Benzina;2.080;Servito;20261225
-30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.;Gasolio;2.130;SelfService;20261224
-30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.;Gasolio;2.340;Servito;20261225
-30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;Benzina;1.879;SelfService;20261222
-30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;Benzina;2.049;Servito;20261222
-30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;GPL;0.869;Servito;20261222
-30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;Gasolio;2.139;SelfService;20261222
-30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;Gasolio;2.309;Servito;20261222
-30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;HVO;2.169;SelfService;20261222
-30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;HiQ Perform+;2.294;SelfService;20261222
-30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;HiQ Perform+;2.464;Servito;20261222
+29278;IP matic;45.8610524;13.4829701;;;Ip Services S.R.L.;Benzina;1.839;SelfService;20261227
+29278;IP matic;45.8610524;13.4829701;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261227
+29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Benzina speciale;2.279;Servito;20261228
+29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Benzina;1.879;SelfService;20261228
+29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Benzina;1.979;Servito;20261228
+29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Gasolio speciale;2.459;Servito;20261228
+29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Gasolio;2.159;SelfService;20261228
+29654;KV;45.8795934;13.4653178;;;Vanello Eugenio & Figli S.P.A;Gasolio;2.259;Servito;20261228
+30039;OIL;45.8177495;13.4377002;;;Azzalini Mario & C. - S.A.S.;Benzina;1.857;Servito;20261227
+30039;OIL;45.8177495;13.4377002;;;Azzalini Mario & C. - S.A.S.;Benzina;1.857;SelfService;20261227
+30039;OIL;45.8177495;13.4377002;;;Azzalini Mario & C. - S.A.S.;Gasolio;2.117;Servito;20261227
+30039;OIL;45.8177495;13.4377002;;;Azzalini Mario & C. - S.A.S.;Gasolio;2.117;SelfService;20261227
+30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.;Benzina;1.870;SelfService;20261227
+30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.;Benzina;2.080;Servito;20261228
+30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.;Gasolio;2.130;SelfService;20261227
+30071;Eni;45.9344822;13.5257412;;;Scolaris Vini - Società a Responsabilità Limitata Detta Altrimenti Cantina Borgo Boschetto, Cantina San Lorenzo, Villa Folini, Bosco Del Tiglio, Cantina Le Magnolie Oppure Ma.Sco.;Gasolio;2.340;Servito;20261228
+30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;Benzina;1.879;SelfService;20261228
+30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;Benzina;2.049;Servito;20261228
+30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;GPL;0.869;Servito;20261228
+30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;Gasolio;2.139;SelfService;20261228
+30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;Gasolio;2.309;Servito;20261228
+30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;HVO;2.169;SelfService;20261228
+30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;HiQ Perform+;2.294;SelfService;20261228
+30690;Q8;46.0969240;13.2886930;;;Duegi S.A.S. di Gattesco Luca e C.;HiQ Perform+;2.464;Servito;20261228
 30719;IP;46.1007380;13.1728220;;;Singh Kulvir;Benzina;1.839;Servito;20261224
 30719;IP;46.1007380;13.1728220;;;Singh Kulvir;GPL;0.834;Servito;20261224
 30719;IP;46.1007380;13.1728220;;;Singh Kulvir;Gasolio;2.109;Servito;20261224
-30744;IP;45.9044736;13.5371580;;;Ip Services S.R.L.;Benzina;1.849;SelfService;20261226
-30744;IP;45.9044736;13.5371580;;;Ip Services S.R.L.;Gasolio;2.149;SelfService;20261226
+30744;IP;45.9044736;13.5371580;;;Ip Services S.R.L.;Benzina;1.849;SelfService;20261227
+30744;IP;45.9044736;13.5371580;;;Ip Services S.R.L.;Gasolio;2.149;SelfService;20261227
 30937;IP;46.2029170;13.1177990;;;;Benzina;1.869;SelfService;20261223
 30937;IP;46.2029170;13.1177990;;;;Benzina;2.059;Servito;20261223
 30937;IP;46.2029170;13.1177990;;;;Gasolio;2.119;SelfService;20261223
 30937;IP;46.2029170;13.1177990;;;;Gasolio;2.309;Servito;20261223
-31170;IP;46.1858366;13.0591611;;;Ip Services S.R.L.;Benzina;1.849;SelfService;20261226
-31170;IP;46.1858366;13.0591611;;;Ip Services S.R.L.;Gasolio;2.149;SelfService;20261226
-31331;IP;45.8018928;13.5461242;;;Ip Services S.R.L.;Benzina;1.839;SelfService;20261226
-31331;IP;45.8018928;13.5461242;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261226
-31521;Vianello Luigi Gas;45.7693460;13.6467583;;;Vega Carburanti S.P.A.;Benzina;1.869;SelfService;20261224
-31521;Vianello Luigi Gas;45.7693460;13.6467583;;;Vega Carburanti S.P.A.;GPL;0.859;Servito;20261224
+31170;IP;46.1858366;13.0591611;;;Ip Services S.R.L.;Benzina;1.849;SelfService;20261227
+31170;IP;46.1858366;13.0591611;;;Ip Services S.R.L.;Gasolio;2.149;SelfService;20261227
+31331;IP;45.8018928;13.5461242;;;Ip Services S.R.L.;Benzina;1.839;SelfService;20261227
+31331;IP;45.8018928;13.5461242;;;Ip Services S.R.L.;Gasolio;2.099;SelfService;20261227
+31521;Vianello Luigi Gas;45.7693460;13.6467583;;;Vega Carburanti S.P.A.;Benzina;1.869;SelfService;20261227
+31521;Vianello Luigi Gas;45.7693460;13.6467583;;;Vega Carburanti S.P.A.;GPL;0.859;Servito;20261227
 31521;Vianello Luigi Gas;45.7693460;13.6467583;;;Vega Carburanti S.P.A.;Gasolio;2.129;SelfService;20261225
 31521;Vianello Luigi Gas;45.7693460;13.6467583;;;Vega Carburanti S.P.A.;HVOlution;2.109;SelfService;20261225
-32118;IP;45.9260305;12.7086022;;;;Benzina;1.899;SelfService;20261223
-32118;IP;45.9260305;12.7086022;;;;Benzina;2.099;Servito;20261223
-32118;IP;45.9260305;12.7086022;;;;Gasolio;2.179;SelfService;20261223
-32118;IP;45.9260305;12.7086022;;;;Gasolio;2.379;Servito;20261223
+31589;Tamoil;46.1881286;13.1161660;;;Nuova Sidap S.R.L.;Benzina WR 100;2.195;SelfService;20261227
+31589;Tamoil;46.1881286;13.1161660;;;Nuova Sidap S.R.L.;Benzina WR 100;2.299;Servito;20261227
+31589;Tamoil;46.1881286;13.1161660;;;Nuova Sidap S.R.L.;Benzina;1.995;SelfService;20261227
+31589;Tamoil;46.1881286;13.1161660;;;Nuova Sidap S.R.L.;Benzina;2.099;Servito;20261227
+31589;Tamoil;46.1881286;13.1161660;;;Nuova Sidap S.R.L.;Gasolio;2.199;SelfService;20261227
+31589;Tamoil;46.1881286;13.1161660;;;Nuova Sidap S.R.L.;Gasolio;2.347;Servito;20261227
+32118;IP;45.9260305;12.7086022;;;;Benzina;1.899;SelfService;20261228
+32118;IP;45.9260305;12.7086022;;;;Benzina;2.099;Servito;20261228
+32118;IP;45.9260305;12.7086022;;;;Gasolio;2.179;SelfService;20261228
+32118;IP;45.9260305;12.7086022;;;;Gasolio;2.379;Servito;20261228
 32420;IP;46.1072198;13.2647922;;;Aurora S.N.C. di Shahu Renato & C.;Benzina;1.849;Servito;20261226
 32420;IP;46.1072198;13.2647922;;;Aurora S.N.C. di Shahu Renato & C.;GPL;0.838;Servito;20261226
 32420;IP;46.1072198;13.2647922;;;Aurora S.N.C. di Shahu Renato & C.;Gasolio;2.119;Servito;20261226
 32420;IP;46.1072198;13.2647922;;;Aurora S.N.C. di Shahu Renato & C.;Metano;2.099;Servito;20261226
-33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Benzina;1.919;Servito;20261223
-33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Benzina;1.919;SelfService;20261223
-33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Gasolio;2.149;Servito;20261223
-33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Gasolio;2.149;SelfService;20261223
-33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Supreme Diesel;2.269;Servito;20261223
+33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Benzina;1.919;Servito;20261228
+33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Benzina;1.919;SelfService;20261228
+33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Gasolio;2.149;Servito;20261228
+33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Gasolio;2.149;SelfService;20261228
+33105;Esso;46.0680120;13.2444420;;;Formaggio Fulvio;Supreme Diesel;2.269;Servito;20261228
 33192;Agip;46.4010866;13.0223111;;;Carboil S.A.S. di Romanini Ivan & C.;Benzina;1.875;SelfService;20261226
 33192;Agip;46.4010866;13.0223111;;;Carboil S.A.S. di Romanini Ivan & C.;Benzina;2.095;Servito;20261226
 33192;Agip;46.4010866;13.0223111;;;Carboil S.A.S. di Romanini Ivan & C.;Blue Diesel;2.235;SelfService;20261226
@@ -431,8 +437,8 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 33192;Agip;46.4010866;13.0223111;;;Carboil S.A.S. di Romanini Ivan & C.;Gasolio;2.135;SelfService;20261226
 33192;Agip;46.4010866;13.0223111;;;Carboil S.A.S. di Romanini Ivan & C.;Gasolio;2.355;Servito;20261226
 33192;Agip;46.4010866;13.0223111;;;Carboil S.A.S. di Romanini Ivan & C.;HVOlution;2.135;SelfService;20261226
-33588;IP;46.0101237;12.6246698;;;Ip Services S.R.L.;Benzina;1.839;SelfService;20261226
-33588;IP;46.0101237;12.6246698;;;Ip Services S.R.L.;Gasolio;2.139;SelfService;20261226
+33588;IP;46.0101237;12.6246698;;;Ip Services S.R.L.;Benzina;1.839;SelfService;20261227
+33588;IP;46.0101237;12.6246698;;;Ip Services S.R.L.;Gasolio;2.139;SelfService;20261227
 34171;Sia Fuel;45.6794586;13.3967913;;;S.I.A. Engineering Construction S.R.L.;Benzina;1.849;SelfService;20261224
 34171;Sia Fuel;45.6794586;13.3967913;;;S.I.A. Engineering Construction S.R.L.;Benzina;1.969;Servito;20261224
 34171;Sia Fuel;45.6794586;13.3967913;;;S.I.A. Engineering Construction S.R.L.;Gasolio;2.109;SelfService;20261224
@@ -449,14 +455,14 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 35107;Q8 Gemona;46.2680481;13.1190521;;;Faber di Fabbro Veronica & C. S.N.C.;Hi-Q Diesel;2.549;Servito;20261224
 35107;Q8 Gemona;46.2680481;13.1190521;;;Faber di Fabbro Veronica & C. S.N.C.;HiQ Perform+;2.199;SelfService;20261224
 35107;Q8 Gemona;46.2680481;13.1190521;;;Faber di Fabbro Veronica & C. S.N.C.;HiQ Perform+;2.289;Servito;20261224
-35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Benzina;1.875;SelfService;20261225
+35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Benzina;1.875;SelfService;20261228
 35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Benzina;2.095;Servito;20261226
-35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Blue Diesel;2.285;SelfService;20261225
-35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Blue Diesel;2.505;Servito;20261224
+35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Blue Diesel;2.285;SelfService;20261228
+35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Blue Diesel;2.505;Servito;20261227
 35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Blue Super;1.870;SelfService;20261224
 35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Blue Super;2.090;Servito;20261224
-35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;GPL;0.824;Servito;20261224
-35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Gasolio;2.135;SelfService;20261225
+35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;GPL;0.824;Servito;20261227
+35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Gasolio;2.135;SelfService;20261228
 35273;;46.0296771;13.2843260;;;Auto Metano Udine di Rosso Cristian & C. S.A.S.;Gasolio;2.355;Servito;20261226
 35330;;46.1000980;13.2062988;;;Stazione Eni di Mazza Giovanni;Benzina;1.899;SelfService;20261221
 35330;;46.1000980;13.2062988;;;Stazione Eni di Mazza Giovanni;Benzina;2.059;Servito;20261221
@@ -464,12 +470,12 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 35330;;46.1000980;13.2062988;;;Stazione Eni di Mazza Giovanni;Gasolio Premium;2.499;Servito;20261221
 35330;;46.1000980;13.2062988;;;Stazione Eni di Mazza Giovanni;Gasolio;2.129;SelfService;20261221
 35330;;46.1000980;13.2062988;;;Stazione Eni di Mazza Giovanni;Gasolio;2.289;Servito;20261221
-35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Benzina;1.899;SelfService;20261225
-35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Benzina;2.059;Servito;20261226
-35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Gasolio;2.129;SelfService;20261224
-35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Gasolio;2.289;Servito;20261225
-35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Supreme Diesel;2.249;SelfService;20261224
-35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Supreme Diesel;2.409;Servito;20261225
+35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Benzina;1.899;SelfService;20261228
+35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Benzina;2.059;Servito;20261228
+35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Gasolio;2.129;SelfService;20261227
+35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Gasolio;2.289;Servito;20261228
+35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Supreme Diesel;2.249;SelfService;20261227
+35355;Esso;46.0165821;13.2569841;;;Rigotto Nerio;Supreme Diesel;2.409;Servito;20261228
 35393;Costantin;45.9677192;12.6236270;;;Commercio Petroli S.R.L.;Benzina;1.810;Servito;20261223
 35393;Costantin;45.9677192;12.6236270;;;Commercio Petroli S.R.L.;Benzina;1.810;SelfService;20261223
 35393;Costantin;45.9677192;12.6236270;;;Commercio Petroli S.R.L.;Gasolio;2.070;Servito;20261223
@@ -481,12 +487,12 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 35394;Costantin;46.0220272;13.2397237;;;Commercio Petroli S.R.L.;Gasolio;2.090;Servito;20261224
 35394;Costantin;46.0220272;13.2397237;;;Commercio Petroli S.R.L.;Gasolio;2.090;SelfService;20261224
 35394;Costantin;46.0220272;13.2397237;;;Commercio Petroli S.R.L.;Metano;2.099;Servito;20261224
-35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Benzina;1.899;SelfService;20261224
-35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Benzina;2.059;Servito;20261224
-35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Gasolio Premium;2.249;SelfService;20261224
-35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Gasolio Premium;2.409;Servito;20261224
-35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Gasolio;2.129;SelfService;20261224
-35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Gasolio;2.289;Servito;20261224
+35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Benzina;1.899;SelfService;20261228
+35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Benzina;2.059;Servito;20261228
+35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Gasolio Premium;2.249;SelfService;20261228
+35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Gasolio Premium;2.409;Servito;20261228
+35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Gasolio;2.129;SelfService;20261228
+35566;Esso;46.2405648;13.0933806;;;Esso - Via Lavio;Gasolio;2.289;Servito;20261228
 35710;Loro;45.9320726;13.1464827;;;Coppino Mattia;Benzina Energy 98 ottani;1.939;Servito;20261224
 35710;Loro;45.9320726;13.1464827;;;Coppino Mattia;Benzina Energy 98 ottani;1.939;SelfService;20261224
 35710;Loro;45.9320726;13.1464827;;;Coppino Mattia;Benzina;1.839;Servito;20261224
@@ -496,34 +502,34 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 35710;Loro;45.9320726;13.1464827;;;Coppino Mattia;Gasolio Energy D;2.189;SelfService;20261224
 35710;Loro;45.9320726;13.1464827;;;Coppino Mattia;Gasolio;2.139;Servito;20261224
 35710;Loro;45.9320726;13.1464827;;;Coppino Mattia;Gasolio;2.139;SelfService;20261224
-35819;IP;46.1210521;13.0008388;;;Singh Manjit;Benzina;1.839;Servito;20261221
-35819;IP;46.1210521;13.0008388;;;Singh Manjit;GPL;0.824;Servito;20261221
-35819;IP;46.1210521;13.0008388;;;Singh Manjit;Gasolio;2.109;Servito;20261221
+35819;IP;46.1210521;13.0008388;;;Singh Manjit;Benzina;1.839;Servito;20261228
+35819;IP;46.1210521;13.0008388;;;Singh Manjit;GPL;0.834;Servito;20261228
+35819;IP;46.1210521;13.0008388;;;Singh Manjit;Gasolio;2.109;Servito;20261228
 36400;Esso;46.4986252;13.3766814;;;Nuova Sidap S.R.L.;Benzina;2.039;SelfService;20261224
 36400;Esso;46.4986252;13.3766814;;;Nuova Sidap S.R.L.;Benzina;2.159;Servito;20261224
 36400;Esso;46.4986252;13.3766814;;;Nuova Sidap S.R.L.;Gasolio;2.269;SelfService;20261224
 36400;Esso;46.4986252;13.3766814;;;Nuova Sidap S.R.L.;Gasolio;2.389;Servito;20261224
 36400;Esso;46.4986252;13.3766814;;;Nuova Sidap S.R.L.;Supreme Diesel;2.389;SelfService;20261224
 36400;Esso;46.4986252;13.3766814;;;Nuova Sidap S.R.L.;Supreme Diesel;2.509;Servito;20261224
-36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Benzina;1.875;SelfService;20261223
-36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Benzina;2.095;Servito;20261223
-36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;GPL;0.968;Servito;20261223
-36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Gasolio speciale;2.399;SelfService;20261223
-36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Gasolio speciale;2.599;Servito;20261223
-36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Gasolio;2.179;SelfService;20261223
-36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Gasolio;2.399;Servito;20261223
-36502;IP;46.0302138;13.1028162;;;;Benzina;1.829;Servito;20261224
-36502;IP;46.0302138;13.1028162;;;;GPL;0.828;Servito;20261224
-36502;IP;46.0302138;13.1028162;;;;Gasolio;2.109;Servito;20261224
-36503;;46.0853205;13.0299877;;;Singh Nirmal;Benzina;1.829;Servito;20261222
-36503;;46.0853205;13.0299877;;;Singh Nirmal;GPL;0.824;Servito;20261222
-36503;;46.0853205;13.0299877;;;Singh Nirmal;Gasolio;2.099;Servito;20261222
+36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Benzina;1.875;SelfService;20261228
+36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Benzina;2.095;Servito;20261228
+36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;GPL;0.968;Servito;20261228
+36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Gasolio speciale;2.399;SelfService;20261228
+36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Gasolio speciale;2.599;Servito;20261228
+36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Gasolio;2.179;SelfService;20261228
+36416;Sarni Oil;46.1857730;13.1193710;;;Sarni S.R.L.;Gasolio;2.399;Servito;20261228
+36502;IP;46.0302138;13.1028162;;;;Benzina;1.829;Servito;20261227
+36502;IP;46.0302138;13.1028162;;;;GPL;0.828;Servito;20261227
+36502;IP;46.0302138;13.1028162;;;;Gasolio;2.109;Servito;20261227
+36503;;46.0853205;13.0299877;;;Singh Nirmal;Benzina;1.829;Servito;20261228
+36503;;46.0853205;13.0299877;;;Singh Nirmal;GPL;0.834;Servito;20261228
+36503;;46.0853205;13.0299877;;;Singh Nirmal;Gasolio;2.099;Servito;20261228
 36921;Distributore ESSO;46.2358745;13.0750952;;;Be.Oil di Fabbro Edoardo & C. S.A.S.;Benzina;1.879;SelfService;20261224
 36921;Distributore ESSO;46.2358745;13.0750952;;;Be.Oil di Fabbro Edoardo & C. S.A.S.;Gasolio Premium;2.219;SelfService;20261224
 36921;Distributore ESSO;46.2358745;13.0750952;;;Be.Oil di Fabbro Edoardo & C. S.A.S.;Gasolio;2.099;SelfService;20261224
-36989;IP;45.9770955;13.1983666;;;;Benzina;1.859;SelfService;20261226
-36989;IP;45.9770955;13.1983666;;;;Gasolio;2.099;SelfService;20261226
-37002;;46.1220950;13.1887220;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Benzina;1.899;Servito;20261226
+36989;IP;45.9770955;13.1983666;;;;Benzina;1.859;SelfService;20261227
+36989;IP;45.9770955;13.1983666;;;;Gasolio;2.099;SelfService;20261227
+37002;;46.1220950;13.1887220;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Benzina;1.899;Servito;20261228
 37002;;46.1220950;13.1887220;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;Benzina;1.899;SelfService;20261226
 37002;;46.1220950;13.1887220;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;HVO;2.139;Servito;20261226
 37002;;46.1220950;13.1887220;;;Tiemme Service S.A.S. di Tribos Daniele Sebastiano & C.;HVO;2.139;SelfService;20261225
@@ -537,12 +543,12 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 37731;Tamoil;45.9687828;12.6155669;;;T.D.M. S.R.L.;Benzina;1.999;SelfService;20261226
 37731;Tamoil;45.9687828;12.6155669;;;T.D.M. S.R.L.;Gasolio;2.199;SelfService;20261226
 37731;Tamoil;45.9687828;12.6155669;;;T.D.M. S.R.L.;HVO;2.169;SelfService;20261226
-38336;Esso;46.0641688;13.2125243;;;Gasoline di Andrea De Benedetti;Benzina;1.899;SelfService;20261224
-38336;Esso;46.0641688;13.2125243;;;Gasoline di Andrea De Benedetti;Gasolio;2.129;SelfService;20261224
+38336;Esso;46.0641688;13.2125243;;;Gasoline di Andrea De Benedetti;Benzina;1.899;SelfService;20261227
+38336;Esso;46.0641688;13.2125243;;;Gasoline di Andrea De Benedetti;Gasolio;2.129;SelfService;20261227
 38336;Esso;46.0641688;13.2125243;;;Gasoline di Andrea De Benedetti;Supreme Diesel;2.249;SelfService;20261226
-38392;Costantin;45.9841107;12.6434827;;;Commercio Petroli S.R.L.;Benzina;1.830;SelfService;20261222
-38392;Costantin;45.9841107;12.6434827;;;Commercio Petroli S.R.L.;Gasolio;2.110;SelfService;20261222
-38392;Costantin;45.9841107;12.6434827;;;Commercio Petroli S.R.L.;HVO100;2.110;SelfService;20261222
+38392;Costantin;45.9841107;12.6434827;;;Commercio Petroli S.R.L.;Benzina;1.830;SelfService;20261227
+38392;Costantin;45.9841107;12.6434827;;;Commercio Petroli S.R.L.;Gasolio;2.110;SelfService;20261227
+38392;Costantin;45.9841107;12.6434827;;;Commercio Petroli S.R.L.;HVO100;2.110;SelfService;20261227
 38527;Tamoil;46.3984188;13.1671584;;;Sarni S.R.L.;Benzina;1.978;SelfService;20261223
 38527;Tamoil;46.3984188;13.1671584;;;Sarni S.R.L.;Benzina;2.198;Servito;20261223
 38527;Tamoil;46.3984188;13.1671584;;;Sarni S.R.L.;Gasolio Ecoplus;2.498;SelfService;20261223
@@ -550,16 +556,16 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 38527;Tamoil;46.3984188;13.1671584;;;Sarni S.R.L.;Gasolio;2.199;SelfService;20261223
 38527;Tamoil;46.3984188;13.1671584;;;Sarni S.R.L.;Gasolio;2.399;Servito;20261223
 38728;Q8;46.0158828;13.2694275;;;Fabro Michele;Benzina;1.879;SelfService;20261226
-38728;Q8;46.0158828;13.2694275;;;Fabro Michele;Benzina;2.049;Servito;20261226
+38728;Q8;46.0158828;13.2694275;;;Fabro Michele;Benzina;2.049;Servito;20261228
 38728;Q8;46.0158828;13.2694275;;;Fabro Michele;Gasolio;2.139;SelfService;20261226
-38728;Q8;46.0158828;13.2694275;;;Fabro Michele;Gasolio;2.309;Servito;20261226
+38728;Q8;46.0158828;13.2694275;;;Fabro Michele;Gasolio;2.309;Servito;20261228
 38728;Q8;46.0158828;13.2694275;;;Fabro Michele;HVO;2.099;SelfService;20261224
 39018;IP;46.1366161;13.2221497;;;Ghulam Kharian di Ahmed Waqas S.A.S.;Benzina;1.839;SelfService;20261221
 39018;IP;46.1366161;13.2221497;;;Ghulam Kharian di Ahmed Waqas S.A.S.;GPL;0.838;Servito;20261226
 39018;IP;46.1366161;13.2221497;;;Ghulam Kharian di Ahmed Waqas S.A.S.;Gasolio;2.109;SelfService;20261221
-39125;Agip;46.5062280;13.5652510;;;Collini Mauro;Benzina;1.870;Servito;20261224
-39125;Agip;46.5062280;13.5652510;;;Collini Mauro;Blue Diesel;2.230;Servito;20261224
-39125;Agip;46.5062280;13.5652510;;;Collini Mauro;Gasolio;2.130;Servito;20261224
+39125;Agip;46.5062280;13.5652510;;;Collini Mauro;Benzina;1.870;Servito;20261228
+39125;Agip;46.5062280;13.5652510;;;Collini Mauro;Blue Diesel;2.230;Servito;20261228
+39125;Agip;46.5062280;13.5652510;;;Collini Mauro;Gasolio;2.130;Servito;20261228
 39261;Esso;45.8286814;13.2809270;;;Gasoline S.A.S. di Maccagnan Gian Luca & C.;Benzina;1.899;SelfService;20261223
 39261;Esso;45.8286814;13.2809270;;;Gasoline S.A.S. di Maccagnan Gian Luca & C.;Benzina;2.049;Servito;20261223
 39261;Esso;45.8286814;13.2809270;;;Gasoline S.A.S. di Maccagnan Gian Luca & C.;Gasolio Premium;2.309;SelfService;20261223
@@ -579,12 +585,12 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 39804;Sarni Oil;45.8817480;13.2594680;;;Sarni S.R.L.;GPL;0.969;Servito;20261223
 39804;Sarni Oil;45.8817480;13.2594680;;;Sarni S.R.L.;Gasolio;2.130;SelfService;20261223
 39804;Sarni Oil;45.8817480;13.2594680;;;Sarni S.R.L.;Gasolio;2.390;Servito;20261223
-3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Benzina;1.869;SelfService;20261222
-3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Benzina;1.995;Servito;20261222
-3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio Premium;2.249;SelfService;20261222
-3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio Premium;2.369;Servito;20261222
-3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio;2.129;SelfService;20261222
-3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio;2.249;Servito;20261222
+3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Benzina;1.869;SelfService;20261228
+3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Benzina;1.995;Servito;20261228
+3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio Premium;2.249;SelfService;20261228
+3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio Premium;2.369;Servito;20261228
+3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio;2.129;SelfService;20261228
+3981;Esso;46.0971470;13.0908110;;;Lizzi & C. S.A.S. di Bertuzzi Graziella;Gasolio;2.249;Servito;20261228
 40343;;46.0147418;13.2184125;;;Sarni S.R.L.;Benzina;1.899;SelfService;20261223
 40343;;46.0147418;13.2184125;;;Sarni S.R.L.;Benzina;2.099;Servito;20261223
 40343;;46.0147418;13.2184125;;;Sarni S.R.L.;Gasolio speciale;2.498;SelfService;20261223
@@ -595,16 +601,16 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 40344;Sarni Oil;46.0157300;13.2190373;;;Sarni S.R.L.;Benzina;2.199;Servito;20261223
 40344;Sarni Oil;46.0157300;13.2190373;;;Sarni S.R.L.;Gasolio;2.199;SelfService;20261223
 40344;Sarni Oil;46.0157300;13.2190373;;;Sarni S.R.L.;Gasolio;2.399;Servito;20261223
-40503;IP;46.0736575;13.2218124;;;Singh Jasbir;Benzina;1.849;Servito;20261221
-40503;IP;46.0736575;13.2218124;;;Singh Jasbir;Gasolio;2.119;Servito;20261221
-40572;Esso;46.5055053;13.5693900;;;Autostazione Rifornimenti S.N.C. di Del Ross Alberto & C.;Benzina;2.086;SelfService;20261221
-40572;Esso;46.5055053;13.5693900;;;Autostazione Rifornimenti S.N.C. di Del Ross Alberto & C.;Gasolio;2.360;SelfService;20261221
-40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Benzina;1.875;SelfService;20261224
-40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Benzina;2.095;Servito;20261224
-40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Blue Diesel;2.235;SelfService;20261224
-40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Blue Diesel;2.455;Servito;20261224
-40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Gasolio;2.135;SelfService;20261224
-40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Gasolio;2.355;Servito;20261224
+40503;IP;46.0736575;13.2218124;;;Singh Jasbir;Benzina;1.849;Servito;20261228
+40503;IP;46.0736575;13.2218124;;;Singh Jasbir;Gasolio;2.119;Servito;20261228
+40572;Esso;46.5055053;13.5693900;;;Autostazione Rifornimenti S.N.C. di Del Ross Alberto & C.;Benzina;2.053;SelfService;20261228
+40572;Esso;46.5055053;13.5693900;;;Autostazione Rifornimenti S.N.C. di Del Ross Alberto & C.;Gasolio;2.281;SelfService;20261228
+40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Benzina;1.875;SelfService;20261227
+40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Benzina;2.095;Servito;20261227
+40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Blue Diesel;2.235;SelfService;20261227
+40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Blue Diesel;2.455;Servito;20261227
+40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Gasolio;2.135;SelfService;20261227
+40869;Agip;45.9636925;12.6509826;;;La Perla S.N.C. di Mohammad Sajjad & C.;Gasolio;2.355;Servito;20261227
 40931;Tamoil;46.4171650;12.7900390;;;Martinis Maria Dora;Benzina;1.869;Servito;20261224
 40931;Tamoil;46.4171650;12.7900390;;;Martinis Maria Dora;Benzina;1.869;SelfService;20261224
 40931;Tamoil;46.4171650;12.7900390;;;Martinis Maria Dora;Gasolio Gelo;2.179;Servito;20261224
@@ -662,8 +668,8 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 46269;gdp;45.8143277;13.3400109;;;Gdp S.R.L.- Cervignano Del F.;Gasolio;2.099;SelfService;20261224
 46269;gdp;45.8143277;13.3400109;;;Gdp S.R.L.- Cervignano Del F.;Gasolio;2.151;Servito;20261224
 46269;gdp;45.8143277;13.3400109;;;Gdp S.R.L.- Cervignano Del F.;HVO;2.109;SelfService;20261224
-46566;;45.9240300;12.9430100;;;Zanchetta Pietro;Benzina;1.947;SelfService;20261219
-46566;;45.9240300;12.9430100;;;Zanchetta Pietro;Gasolio;2.212;SelfService;20261219
+46566;;45.9240300;12.9430100;;;Zanchetta Pietro;Benzina;1.947;SelfService;20261227
+46566;;45.9240300;12.9430100;;;Zanchetta Pietro;Gasolio;2.212;SelfService;20261227
 46714;ENI FONTANAFREDDA;45.9865070;12.5880560;;;FILIPPETTO 4 S.A.S. DI BORTOLIN ROSA SANTA & C.;Benzina;1.870;SelfService;20261224
 46714;ENI FONTANAFREDDA;45.9865070;12.5880560;;;FILIPPETTO 4 S.A.S. DI BORTOLIN ROSA SANTA & C.;Blue Diesel;2.230;SelfService;20261224
 46714;ENI FONTANAFREDDA;45.9865070;12.5880560;;;FILIPPETTO 4 S.A.S. DI BORTOLIN ROSA SANTA & C.;Gasolio;2.130;SelfService;20261224
@@ -677,9 +683,9 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 47014;Esso;45.9341470;13.6035740;;;Geff S.R.L.;Gasolio;2.149;SelfService;20261225
 47037;IP;46.5489890;12.8543690;;;Geff S.R.L.;Benzina;1.939;SelfService;20261226
 47037;IP;46.5489890;12.8543690;;;Geff S.R.L.;Gasolio;2.213;SelfService;20261226
-47089;Tamoil Stazione di servizio 6234;45.6862770;13.7476441;;;T.D.M. S.r.l.;Benzina;1.889;Servito;20261226
+47089;Tamoil Stazione di servizio 6234;45.6862770;13.7476441;;;T.D.M. S.r.l.;Benzina;1.889;Servito;20261228
 47089;Tamoil Stazione di servizio 6234;45.6862770;13.7476441;;;T.D.M. S.r.l.;Benzina;1.889;SelfService;20261225
-47089;Tamoil Stazione di servizio 6234;45.6862770;13.7476441;;;T.D.M. S.r.l.;Gasolio;2.159;Servito;20261226
+47089;Tamoil Stazione di servizio 6234;45.6862770;13.7476441;;;T.D.M. S.r.l.;Gasolio;2.159;Servito;20261228
 47089;Tamoil Stazione di servizio 6234;45.6862770;13.7476441;;;T.D.M. S.r.l.;Gasolio;2.159;SelfService;20261225
 47169;Stazione di servizio GNP - Monfalcone;45.7922625;13.5601720;;;Gruppo Nord Petroli S.R.L.;Benzina;1.839;SelfService;20261224
 47169;Stazione di servizio GNP - Monfalcone;45.7922625;13.5601720;;;Gruppo Nord Petroli S.R.L.;Gasolio;2.099;SelfService;20261225
@@ -687,31 +693,31 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 47777;ESSO;45.6178992;13.8150263;;;Meva Società a Responsabilità Limitata Semplificata;Benzina;1.899;SelfService;20261224
 47777;ESSO;45.6178992;13.8150263;;;Meva Società a Responsabilità Limitata Semplificata;Gasolio;2.239;SelfService;20261224
 47777;ESSO;45.6178992;13.8150263;;;Meva Società a Responsabilità Limitata Semplificata;Supreme Diesel;2.429;SelfService;20261224
-47902;Oil Italia;46.5265771;13.0127002;;;Oil Italia S.R.L. Oil Italia Gmbh;Benzina;1.869;Servito;20261226
-47902;Oil Italia;46.5265771;13.0127002;;;Oil Italia S.R.L. Oil Italia Gmbh;Benzina;1.869;SelfService;20261226
-47902;Oil Italia;46.5265771;13.0127002;;;Oil Italia S.R.L. Oil Italia Gmbh;Gasolio;2.149;Servito;20261226
-47902;Oil Italia;46.5265771;13.0127002;;;Oil Italia S.R.L. Oil Italia Gmbh;Gasolio;2.149;SelfService;20261226
+47902;Oil Italia;46.5265771;13.0127002;;;Oil Italia S.R.L. Oil Italia Gmbh;Benzina;1.869;Servito;20261227
+47902;Oil Italia;46.5265771;13.0127002;;;Oil Italia S.R.L. Oil Italia Gmbh;Benzina;1.869;SelfService;20261227
+47902;Oil Italia;46.5265771;13.0127002;;;Oil Italia S.R.L. Oil Italia Gmbh;Gasolio;2.149;Servito;20261227
+47902;Oil Italia;46.5265771;13.0127002;;;Oil Italia S.R.L. Oil Italia Gmbh;Gasolio;2.149;SelfService;20261227
 48573;Q8 Easy;46.1165616;13.2239162;;;Servizi & Gestioni Italia S.R.L.;Benzina;1.839;SelfService;20261223
 48573;Q8 Easy;46.1165616;13.2239162;;;Servizi & Gestioni Italia S.R.L.;Gasolio;2.089;SelfService;20261223
-48900;IP;46.0322340;13.2170950;;;Singh Inder Deep;Benzina;1.859;SelfService;20261226
-48900;IP;46.0322340;13.2170950;;;Singh Inder Deep;Benzina;2.069;Servito;20261226
-48900;IP;46.0322340;13.2170950;;;Singh Inder Deep;Gasolio;2.129;SelfService;20261226
-48900;IP;46.0322340;13.2170950;;;Singh Inder Deep;Gasolio;2.339;Servito;20261226
+48900;IP;46.0322340;13.2170950;;;Singh Inder Deep;Benzina;1.859;SelfService;20261228
+48900;IP;46.0322340;13.2170950;;;Singh Inder Deep;Benzina;2.069;Servito;20261228
+48900;IP;46.0322340;13.2170950;;;Singh Inder Deep;Gasolio;2.129;SelfService;20261228
+48900;IP;46.0322340;13.2170950;;;Singh Inder Deep;Gasolio;2.339;Servito;20261228
 49016;IP;46.0084830;13.4367940;;;V&C Carburanti S.N.C. di Mahmood Asad & C.;Benzina;1.829;Servito;20261222
 49016;IP;46.0084830;13.4367940;;;V&C Carburanti S.N.C. di Mahmood Asad & C.;Gasolio;2.089;Servito;20261222
 49018;IP;46.0586332;13.3828228;;;V & C Carburanti S.N.C.;Benzina;1.829;Servito;20261222
 49018;IP;46.0586332;13.3828228;;;V & C Carburanti S.N.C.;GPL;0.824;Servito;20261222
 49018;IP;46.0586332;13.3828228;;;V & C Carburanti S.N.C.;Gasolio;2.099;Servito;20261222
-49248;Eni;46.0331350;13.3017180;;;Sachdeva Ashok;Benzina;1.875;SelfService;20261225
-49248;Eni;46.0331350;13.3017180;;;Sachdeva Ashok;Blue Diesel;2.235;SelfService;20261225
-49248;Eni;46.0331350;13.3017180;;;Sachdeva Ashok;Gasolio;2.135;SelfService;20261225
-49270;Eni;45.8378802;13.2114657;;;Eni Station;Benzina;1.870;SelfService;20261225
+49248;Eni;46.0331350;13.3017180;;;Sachdeva Ashok;Benzina;1.875;SelfService;20261227
+49248;Eni;46.0331350;13.3017180;;;Sachdeva Ashok;Blue Diesel;2.235;SelfService;20261227
+49248;Eni;46.0331350;13.3017180;;;Sachdeva Ashok;Gasolio;2.135;SelfService;20261227
+49270;Eni;45.8378802;13.2114657;;;Eni Station;Benzina;1.870;SelfService;20261227
 49270;Eni;45.8378802;13.2114657;;;Eni Station;Benzina;2.080;Servito;20261226
-49270;Eni;45.8378802;13.2114657;;;Eni Station;Blue Diesel;2.230;SelfService;20261225
+49270;Eni;45.8378802;13.2114657;;;Eni Station;Blue Diesel;2.230;SelfService;20261227
 49270;Eni;45.8378802;13.2114657;;;Eni Station;Blue Diesel;2.440;Servito;20261226
-49270;Eni;45.8378802;13.2114657;;;Eni Station;Gasolio;2.130;SelfService;20261225
+49270;Eni;45.8378802;13.2114657;;;Eni Station;Gasolio;2.130;SelfService;20261227
 49270;Eni;45.8378802;13.2114657;;;Eni Station;Gasolio;2.340;Servito;20261226
-49270;Eni;45.8378802;13.2114657;;;Eni Station;HVOlution;2.130;SelfService;20261225
+49270;Eni;45.8378802;13.2114657;;;Eni Station;HVOlution;2.130;SelfService;20261227
 49270;Eni;45.8378802;13.2114657;;;Eni Station;HVOlution;2.340;Servito;20261226
 49549;Eni;45.9905070;13.3653190;;;Eni Fuel S.P.A.;Benzina;1.870;SelfService;20261226
 49549;Eni;45.9905070;13.3653190;;;Eni Fuel S.P.A.;Benzina;2.080;Servito;20261226
@@ -719,18 +725,18 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 49549;Eni;45.9905070;13.3653190;;;Eni Fuel S.P.A.;Gasolio;2.340;Servito;20261226
 49549;Eni;45.9905070;13.3653190;;;Eni Fuel S.P.A.;HVOlution;2.130;SelfService;20261226
 49549;Eni;45.9905070;13.3653190;;;Eni Fuel S.P.A.;HVOlution;2.340;Servito;20261226
-49681;;45.9903730;12.8658910;;;;Benzina;1.869;SelfService;20261223
-49681;;45.9903730;12.8658910;;;;Benzina;2.069;Servito;20261223
-49681;;45.9903730;12.8658910;;;;GPL;0.859;Servito;20261223
-49681;;45.9903730;12.8658910;;;;Gasolio;2.129;SelfService;20261223
-49681;;45.9903730;12.8658910;;;;Gasolio;2.329;Servito;20261223
+49681;;45.9903730;12.8658910;;;;Benzina;1.869;SelfService;20261228
+49681;;45.9903730;12.8658910;;;;Benzina;2.069;Servito;20261228
+49681;;45.9903730;12.8658910;;;;GPL;0.859;Servito;20261228
+49681;;45.9903730;12.8658910;;;;Gasolio;2.129;SelfService;20261228
+49681;;45.9903730;12.8658910;;;;Gasolio;2.329;Servito;20261228
 50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Benzina;1.875;SelfService;20261226
-50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Benzina;2.095;Servito;20261224
+50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Benzina;2.095;Servito;20261227
 50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Blue Diesel;2.305;SelfService;20261226
-50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Blue Diesel;2.525;Servito;20261224
-50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;GPL;0.814;Servito;20261224
+50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Blue Diesel;2.525;Servito;20261227
+50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;GPL;0.814;Servito;20261227
 50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Gasolio;2.135;SelfService;20261226
-50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Gasolio;2.355;Servito;20261224
+50014;stazione di servizio ENI di Singh Manjeet;45.9968815;12.6315413;;;Singh Manjeet;Gasolio;2.355;Servito;20261227
 50406;IP;46.0711080;13.2371562;;;Hassan Ali;Benzina;1.869;Servito;20261226
 50406;IP;46.0711080;13.2371562;;;Hassan Ali;Gasolio;2.139;Servito;20261226
 50653;Stazione di servizio ESSO Riva Gabriele;45.7200848;13.7214831;;;Riva Gabriele;Benzina;1.909;Servito;20261223
@@ -753,15 +759,15 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 50747;ENI ENIMOV;45.6152860;13.7908860;;;Eni Fuel S.P.A.;HVOlution;2.130;SelfService;20261226
 50781;Esso;46.3949900;13.2152760;;;01959 Esso - Resiutta;Benzina;1.979;SelfService;20261226
 50781;Esso;46.3949900;13.2152760;;;01959 Esso - Resiutta;Gasolio;2.249;SelfService;20261226
-50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Benzina;1.870;SelfService;20261225
+50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Benzina;1.870;SelfService;20261228
 50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Benzina;2.080;Servito;20261226
-50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Blue Diesel;2.230;SelfService;20261225
+50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Blue Diesel;2.230;SelfService;20261228
 50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Blue Diesel;2.440;Servito;20261226
-50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Gasolio;2.130;SelfService;20261225
+50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Gasolio;2.130;SelfService;20261228
 50899;Agip;46.0248633;13.1684443;;;fratelli Rinaldi S.N.C. di Matteo e Paolo Rinaldi;Gasolio;2.340;Servito;20261226
-50900;Esso;46.1044922;13.2296300;;;F.Lli Rinaldi S.N.C.di Matteo e Paolo Rinaldi;Benzina;1.899;SelfService;20261222
-50900;Esso;46.1044922;13.2296300;;;F.Lli Rinaldi S.N.C.di Matteo e Paolo Rinaldi;Gasolio;2.149;SelfService;20261222
-50900;Esso;46.1044922;13.2296300;;;F.Lli Rinaldi S.N.C.di Matteo e Paolo Rinaldi;Supreme Diesel;2.489;SelfService;20261222
+50900;Esso;46.1044922;13.2296300;;;F.Lli Rinaldi S.N.C.di Matteo e Paolo Rinaldi;Benzina;1.899;SelfService;20261228
+50900;Esso;46.1044922;13.2296300;;;F.Lli Rinaldi S.N.C.di Matteo e Paolo Rinaldi;Gasolio;2.149;SelfService;20261228
+50900;Esso;46.1044922;13.2296300;;;F.Lli Rinaldi S.N.C.di Matteo e Paolo Rinaldi;Supreme Diesel;2.489;SelfService;20261228
 50952;Eni;46.0645371;13.2120337;;;Favaro Giulio;Benzina;1.875;SelfService;20261226
 50952;Eni;46.0645371;13.2120337;;;Favaro Giulio;Benzina;2.095;Servito;20261226
 50952;Eni;46.0645371;13.2120337;;;Favaro Giulio;Blue Diesel;2.235;SelfService;20261226
@@ -772,9 +778,9 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 51155;IP;46.0970857;13.1972654;;;Virk Petrolio di Waseem Hayat;Benzina;1.829;Servito;20261225
 51155;IP;46.0970857;13.1972654;;;Virk Petrolio di Waseem Hayat;GPL;0.828;Servito;20261225
 51155;IP;46.0970857;13.1972654;;;Virk Petrolio di Waseem Hayat;Gasolio;2.099;Servito;20261225
-51341;Esso Trieste;45.6400267;13.7889179;;;Mian S.N.C.di Davide e Francesco Mian;Benzina;1.939;SelfService;20261222
-51341;Esso Trieste;45.6400267;13.7889179;;;Mian S.N.C.di Davide e Francesco Mian;Gasolio;2.199;SelfService;20261222
-51341;Esso Trieste;45.6400267;13.7889179;;;Mian S.N.C.di Davide e Francesco Mian;Supreme Diesel;2.439;SelfService;20261222
+51341;Esso Trieste;45.6400267;13.7889179;;;Mian S.N.C.di Davide e Francesco Mian;Benzina;1.939;SelfService;20261228
+51341;Esso Trieste;45.6400267;13.7889179;;;Mian S.N.C.di Davide e Francesco Mian;Gasolio;2.199;SelfService;20261228
+51341;Esso Trieste;45.6400267;13.7889179;;;Mian S.N.C.di Davide e Francesco Mian;Supreme Diesel;2.439;SelfService;20261228
 51809;Eni;46.2035220;13.1204010;;;;Benzina;1.870;SelfService;20261226
 51809;Eni;46.2035220;13.1204010;;;;Benzina;2.080;Servito;20261226
 51809;Eni;46.2035220;13.1204010;;;;Blue Super;2.020;SelfService;20261226
@@ -782,19 +788,19 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 51809;Eni;46.2035220;13.1204010;;;;Gasolio;2.130;SelfService;20261226
 51809;Eni;46.2035220;13.1204010;;;;Gasolio;2.340;Servito;20261226
 51809;Eni;46.2035220;13.1204010;;;;HVOlution;2.130;SelfService;20261226
-51905;Eni 3090 - Sappada;46.5646868;12.6712215;;;Geff S.r.l..;Benzina;1.870;SelfService;20261224
-51905;Eni 3090 - Sappada;46.5646868;12.6712215;;;Geff S.r.l..;Gasolio;2.130;SelfService;20261224
-51967;Azzalini energie;45.6056812;13.8075232;;;Azzalini energie;Benzina;1.877;Servito;20261226
-51967;Azzalini energie;45.6056812;13.8075232;;;Azzalini energie;Benzina;1.877;SelfService;20261226
-51967;Azzalini energie;45.6056812;13.8075232;;;Azzalini energie;Gasolio;2.167;Servito;20261226
-51967;Azzalini energie;45.6056812;13.8075232;;;Azzalini energie;Gasolio;2.167;SelfService;20261226
+51905;Eni 3090 - Sappada;46.5646868;12.6712215;;;Geff S.r.l..;Benzina;1.870;SelfService;20261227
+51905;Eni 3090 - Sappada;46.5646868;12.6712215;;;Geff S.r.l..;Gasolio;2.130;SelfService;20261227
+51967;Azzalini energie;45.6056812;13.8075232;;;Azzalini energie;Benzina;1.877;Servito;20261227
+51967;Azzalini energie;45.6056812;13.8075232;;;Azzalini energie;Benzina;1.877;SelfService;20261227
+51967;Azzalini energie;45.6056812;13.8075232;;;Azzalini energie;Gasolio;2.167;Servito;20261227
+51967;Azzalini energie;45.6056812;13.8075232;;;Azzalini energie;Gasolio;2.167;SelfService;20261227
 52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Benzina;1.869;SelfService;20261226
-52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Benzina;2.079;Servito;20261224
+52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Benzina;2.079;Servito;20261227
 52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Blue Diesel;2.229;SelfService;20261226
-52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Blue Diesel;2.439;Servito;20261224
+52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Blue Diesel;2.439;Servito;20261227
 52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;GPL;0.849;Servito;20261226
 52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Gasolio;2.129;SelfService;20261226
-52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Gasolio;2.339;Servito;20261224
+52015;Eni;46.2060920;13.1883470;;;Astolfi Marco;Gasolio;2.339;Servito;20261227
 52227;;45.8824578;13.2582772;;;Eni Fuel S.P.A.;Benzina;1.870;SelfService;20261225
 52227;;45.8824578;13.2582772;;;Eni Fuel S.P.A.;Benzina;2.080;Servito;20261225
 52227;;45.8824578;13.2582772;;;Eni Fuel S.P.A.;Blue Diesel;2.230;SelfService;20261225
@@ -815,15 +821,15 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 52438;Tamoil;46.0283439;13.2588105;;;6979;Benzina WR 100;1.999;SelfService;20261226
 52438;Tamoil;46.0283439;13.2588105;;;6979;Benzina;1.849;Servito;20261226
 52438;Tamoil;46.0283439;13.2588105;;;6979;Benzina;1.849;SelfService;20261226
-52438;Tamoil;46.0283439;13.2588105;;;6979;Gasolio;2.099;Servito;20261224
+52438;Tamoil;46.0283439;13.2588105;;;6979;Gasolio;2.099;Servito;20261227
 52438;Tamoil;46.0283439;13.2588105;;;6979;Gasolio;2.099;SelfService;20261226
-52438;Tamoil;46.0283439;13.2588105;;;6979;HVO;2.069;Servito;20261224
+52438;Tamoil;46.0283439;13.2588105;;;6979;HVO;2.069;Servito;20261227
 52438;Tamoil;46.0283439;13.2588105;;;6979;HVO;2.069;SelfService;20261226
-52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;Benzina;1.879;SelfService;20261226
-52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;Benzina;2.049;Servito;20261226
-52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;GPL;0.849;Servito;20261226
-52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;Gasolio;2.139;SelfService;20261226
-52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;Gasolio;2.309;Servito;20261226
+52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;Benzina;1.879;SelfService;20261227
+52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;Benzina;2.049;Servito;20261227
+52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;GPL;0.849;Servito;20261227
+52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;Gasolio;2.139;SelfService;20261227
+52553;Q8;46.0929704;13.1918851;;;Muharremi Altin;Gasolio;2.309;Servito;20261227
 52765;2P Carburanti;46.0933297;13.2318825;;;2p Udine;Benzina;1.849;Servito;20261224
 52765;2P Carburanti;46.0933297;13.2318825;;;2p Udine;Benzina;1.849;SelfService;20261224
 52765;2P Carburanti;46.0933297;13.2318825;;;2p Udine;Gasolio;2.099;Servito;20261224
@@ -834,32 +840,32 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 53066;Tamoil;45.7179015;13.0498053;;;T.D.M. S.R.L.;GPL;0.839;Servito;20261224
 53066;Tamoil;45.7179015;13.0498053;;;T.D.M. S.R.L.;Gasolio;2.119;SelfService;20261226
 53066;Tamoil;45.7179015;13.0498053;;;T.D.M. S.R.L.;HVO;2.089;SelfService;20261226
-53341;IP;45.6393200;13.7603681;;;Geff S.r.l.;Benzina;1.869;SelfService;20261224
-53341;IP;45.6393200;13.7603681;;;Geff S.r.l.;Gasolio;2.169;SelfService;20261225
-53483;Eni;45.8112749;13.5218318;;;Eni;Benzina;1.875;SelfService;20261225
-53483;Eni;45.8112749;13.5218318;;;Eni;Benzina;2.095;Servito;20261225
-53483;Eni;45.8112749;13.5218318;;;Eni;Blue Diesel;2.235;SelfService;20261225
-53483;Eni;45.8112749;13.5218318;;;Eni;Blue Diesel;2.455;Servito;20261225
-53483;Eni;45.8112749;13.5218318;;;Eni;Gasolio;2.135;SelfService;20261225
-53483;Eni;45.8112749;13.5218318;;;Eni;Gasolio;2.355;Servito;20261225
-53483;Eni;45.8112749;13.5218318;;;Eni;HVOlution;2.135;SelfService;20261225
-53483;Eni;45.8112749;13.5218318;;;Eni;HVOlution;2.355;Servito;20261225
+53341;IP;45.6393200;13.7603681;;;Geff S.r.l.;Benzina;1.869;SelfService;20261227
+53341;IP;45.6393200;13.7603681;;;Geff S.r.l.;Gasolio;2.169;SelfService;20261227
+53483;Eni;45.8112749;13.5218318;;;Eni;Benzina;1.875;SelfService;20261228
+53483;Eni;45.8112749;13.5218318;;;Eni;Benzina;2.095;Servito;20261228
+53483;Eni;45.8112749;13.5218318;;;Eni;Blue Diesel;2.235;SelfService;20261228
+53483;Eni;45.8112749;13.5218318;;;Eni;Blue Diesel;2.455;Servito;20261228
+53483;Eni;45.8112749;13.5218318;;;Eni;Gasolio;2.135;SelfService;20261228
+53483;Eni;45.8112749;13.5218318;;;Eni;Gasolio;2.355;Servito;20261228
+53483;Eni;45.8112749;13.5218318;;;Eni;HVOlution;2.135;SelfService;20261228
+53483;Eni;45.8112749;13.5218318;;;Eni;HVOlution;2.355;Servito;20261228
 53525;IP;46.1497874;13.3440433;;;Cg Service di Cattarossi Gianluca;Benzina;1.829;Servito;20261224
 53525;IP;46.1497874;13.3440433;;;Cg Service di Cattarossi Gianluca;Gasolio;2.099;Servito;20261224
 53643;;46.1535669;13.2186863;;;Impianto Ip Tricesimo - Fuel Service S.A.S.;Benzina;1.899;SelfService;20261224
 53643;;46.1535669;13.2186863;;;Impianto Ip Tricesimo - Fuel Service S.A.S.;Gasolio;2.179;SelfService;20261224
-53727;ENILIVE;45.7185651;13.7299462;;;;Benzina;1.870;SelfService;20261225
+53727;ENILIVE;45.7185651;13.7299462;;;;Benzina;1.870;SelfService;20261227
 53727;ENILIVE;45.7185651;13.7299462;;;;Benzina;2.080;Servito;20261224
-53727;ENILIVE;45.7185651;13.7299462;;;;Gasolio;2.130;SelfService;20261225
+53727;ENILIVE;45.7185651;13.7299462;;;;Gasolio;2.130;SelfService;20261227
 53727;ENILIVE;45.7185651;13.7299462;;;;Gasolio;2.340;Servito;20261224
 53730;Retitalia;46.4152831;12.7967519;;;Leonardo Frare;Benzina;2.019;Servito;20261224
 53730;Retitalia;46.4152831;12.7967519;;;Leonardo Frare;Benzina;2.019;SelfService;20261224
 53730;Retitalia;46.4152831;12.7967519;;;Leonardo Frare;Gasolio;2.373;Servito;20261224
 53730;Retitalia;46.4152831;12.7967519;;;Leonardo Frare;Gasolio;2.373;SelfService;20261224
-55275;Ip;45.9366623;13.5845301;;;Rompu Constantin;Benzina;1.899;SelfService;20261219
-55275;Ip;45.9366623;13.5845301;;;Rompu Constantin;Benzina;2.099;Servito;20261219
-55275;Ip;45.9366623;13.5845301;;;Rompu Constantin;Gasolio;2.208;SelfService;20261219
-55275;Ip;45.9366623;13.5845301;;;Rompu Constantin;Gasolio;2.408;Servito;20261219
+55275;Ip;45.9366623;13.5845301;;;Rompu Constantin;Benzina;1.899;SelfService;20261227
+55275;Ip;45.9366623;13.5845301;;;Rompu Constantin;Benzina;2.099;Servito;20261227
+55275;Ip;45.9366623;13.5845301;;;Rompu Constantin;Gasolio;2.208;SelfService;20261227
+55275;Ip;45.9366623;13.5845301;;;Rompu Constantin;Gasolio;2.408;Servito;20261227
 55592;Pv 53568;46.0826080;13.3927630;;;Gestioni Innovative Italia S.r.l..;Benzina;1.870;SelfService;20261226
 55592;Pv 53568;46.0826080;13.3927630;;;Gestioni Innovative Italia S.r.l..;Benzina;2.080;Servito;20261226
 55592;Pv 53568;46.0826080;13.3927630;;;Gestioni Innovative Italia S.r.l..;GPL;0.831;Servito;20261226
@@ -885,16 +891,16 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 58569;56062 Udine;46.0875018;13.2331962;;;Enimoov S.p.A.;Gasolio;2.130;SelfService;20261226
 58569;56062 Udine;46.0875018;13.2331962;;;Enimoov S.p.A.;Gasolio;2.340;Servito;20261226
 58569;56062 Udine;46.0875018;13.2331962;;;Enimoov S.p.A.;HVOlution;2.130;SelfService;20261226
-59139;Ip Geff Cividale 41986;46.0819070;13.4240359;;;Geff S.r.l.;Benzina;1.859;SelfService;20261225
+59139;Ip Geff Cividale 41986;46.0819070;13.4240359;;;Geff S.r.l.;Benzina;1.859;SelfService;20261227
 59139;Ip Geff Cividale 41986;46.0819070;13.4240359;;;Geff S.r.l.;Gasolio;2.129;SelfService;20261226
 59181;Cavasso Nuovo - Pontello;46.1853970;12.7665580;;;Pontello Andrea;Benzina;1.870;SelfService;20261224
 59181;Cavasso Nuovo - Pontello;46.1853970;12.7665580;;;Pontello Andrea;Blue Diesel;2.230;SelfService;20261224
 59181;Cavasso Nuovo - Pontello;46.1853970;12.7665580;;;Pontello Andrea;Gasolio;2.130;SelfService;20261224
-59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;Benzina;1.839;SelfService;20261225
-59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;Benzina;2.039;Servito;20261224
-59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;GPL;0.849;Servito;20261224
-59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;Gasolio;2.099;SelfService;20261225
-59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;Gasolio;2.299;Servito;20261224
+59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;Benzina;1.839;SelfService;20261228
+59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;Benzina;2.039;Servito;20261228
+59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;GPL;0.849;Servito;20261228
+59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;Gasolio;2.099;SelfService;20261228
+59543;Ip;45.8193190;13.4762330;;;Alfa S.N.C. di Pilenga Lorenzo e Fabrizio;Gasolio;2.299;Servito;20261228
 59670;Trivengas;45.9151532;13.4677937;;;Ricciardi Giovanni;Benzina;1.849;SelfService;20261226
 59670;Trivengas;45.9151532;13.4677937;;;Ricciardi Giovanni;GPL;0.859;SelfService;20261226
 59670;Trivengas;45.9151532;13.4677937;;;Ricciardi Giovanni;Gasolio;2.129;SelfService;20261226
@@ -908,21 +914,21 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 62339;Q8 2523 - Arba;46.1636778;12.7941761;;;Geff S.r.l.;HVO;2.129;SelfService;20261226
 62339;Q8 2523 - Arba;46.1636778;12.7941761;;;Geff S.r.l.;Hi-Q Diesel;2.429;SelfService;20261226
 62339;Q8 2523 - Arba;46.1636778;12.7941761;;;Geff S.r.l.;Metano;2.249;Servito;20261226
-62555;Cormons Azzalini Energie;45.9588317;13.4638003;;;Oil Italia SRL;Benzina;1.829;Servito;20261226
-62555;Cormons Azzalini Energie;45.9588317;13.4638003;;;Oil Italia SRL;Benzina;1.829;SelfService;20261226
-62555;Cormons Azzalini Energie;45.9588317;13.4638003;;;Oil Italia SRL;Gasolio;2.099;Servito;20261226
-62555;Cormons Azzalini Energie;45.9588317;13.4638003;;;Oil Italia SRL;Gasolio;2.099;SelfService;20261226
+62555;Cormons Azzalini Energie;45.9588317;13.4638003;;;Oil Italia SRL;Benzina;1.829;Servito;20261227
+62555;Cormons Azzalini Energie;45.9588317;13.4638003;;;Oil Italia SRL;Benzina;1.829;SelfService;20261227
+62555;Cormons Azzalini Energie;45.9588317;13.4638003;;;Oil Italia SRL;Gasolio;2.099;Servito;20261227
+62555;Cormons Azzalini Energie;45.9588317;13.4638003;;;Oil Italia SRL;Gasolio;2.099;SelfService;20261227
 63354;Costantin;45.9599282;12.5096573;;;COMMERCIO PETROLI S.R.L.;Benzina;1.840;Servito;20261224
 63354;Costantin;45.9599282;12.5096573;;;COMMERCIO PETROLI S.R.L.;Benzina;1.840;SelfService;20261224
 63354;Costantin;45.9599282;12.5096573;;;COMMERCIO PETROLI S.R.L.;Gasolio;2.110;Servito;20261224
 63354;Costantin;45.9599282;12.5096573;;;COMMERCIO PETROLI S.R.L.;Gasolio;2.110;SelfService;20261224
-63552;Azzalini Gorizia;45.9355997;13.6003351;;;Oil Italia S.r.l.;Benzina;1.867;SelfService;20261226
-63552;Azzalini Gorizia;45.9355997;13.6003351;;;Oil Italia S.r.l.;Gasolio;2.127;SelfService;20261226
-6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;Benzina;1.889;Servito;20261224
-6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;GPL;0.849;Servito;20261224
-6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;Gasolio;2.129;Servito;20261224
-6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;Hi-Q Diesel;2.429;Servito;20261224
-6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;HiQ Perform+;2.189;Servito;20261224
+63552;Azzalini Gorizia;45.9355997;13.6003351;;;Oil Italia S.r.l.;Benzina;1.867;SelfService;20261227
+63552;Azzalini Gorizia;45.9355997;13.6003351;;;Oil Italia S.r.l.;Gasolio;2.127;SelfService;20261227
+6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;Benzina;1.889;Servito;20261228
+6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;GPL;0.849;Servito;20261228
+6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;Gasolio;2.129;Servito;20261228
+6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;Hi-Q Diesel;2.429;Servito;20261228
+6856;Q8;46.0595279;13.2200005;;;Sclippa Lino;HiQ Perform+;2.189;Servito;20261228
 6987;IP;46.0396718;13.2529196;;;Jetrent S.R.L.;Benzina;1.837;SelfService;20261227
 6987;IP;46.0396718;13.2529196;;;Jetrent S.R.L.;GPL;0.839;Servito;20261227
 6987;IP;46.0396718;13.2529196;;;Jetrent S.R.L.;Gasolio;2.097;SelfService;20261227
@@ -943,8 +949,8 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 7293;Q8 Easy;46.0230701;13.2724298;;;Servizi & Gestioni Italia S.R.L.;Benzina;1.827;SelfService;20261222
 7293;Q8 Easy;46.0230701;13.2724298;;;Servizi & Gestioni Italia S.R.L.;GPL;0.879;Servito;20261222
 7293;Q8 Easy;46.0230701;13.2724298;;;Servizi & Gestioni Italia S.R.L.;Gasolio;2.087;SelfService;20261222
-7366;Eni;46.1049231;13.2617815;;;fratelli Giliberti S.N.C. di Giliberti Luca & Tiziano;Benzina;1.885;SelfService;20261225
-7366;Eni;46.1049231;13.2617815;;;fratelli Giliberti S.N.C. di Giliberti Luca & Tiziano;Benzina;2.095;Servito;20261224
+7366;Eni;46.1049231;13.2617815;;;fratelli Giliberti S.N.C. di Giliberti Luca & Tiziano;Benzina;1.885;SelfService;20261227
+7366;Eni;46.1049231;13.2617815;;;fratelli Giliberti S.N.C. di Giliberti Luca & Tiziano;Benzina;2.095;Servito;20261227
 7366;Eni;46.1049231;13.2617815;;;fratelli Giliberti S.N.C. di Giliberti Luca & Tiziano;Blue Diesel;2.355;SelfService;20261226
 7366;Eni;46.1049231;13.2617815;;;fratelli Giliberti S.N.C. di Giliberti Luca & Tiziano;Blue Diesel;2.565;Servito;20261226
 7366;Eni;46.1049231;13.2617815;;;fratelli Giliberti S.N.C. di Giliberti Luca & Tiziano;Gasolio;2.145;SelfService;20261226
@@ -952,11 +958,11 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 7481;Esso;45.9638050;12.6503506;;;Tesolin Fabio;Benzina;1.899;SelfService;20261224
 7481;Esso;45.9638050;12.6503506;;;Tesolin Fabio;Gasolio;2.129;SelfService;20261224
 8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Benzina;1.870;SelfService;20261226
-8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Benzina;2.080;Servito;20261224
+8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Benzina;2.080;Servito;20261227
 8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Blue Diesel;2.230;SelfService;20261226
-8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Blue Diesel;2.440;Servito;20261224
+8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Blue Diesel;2.440;Servito;20261227
 8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Gasolio;2.130;SelfService;20261226
-8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Gasolio;2.340;Servito;20261224
+8420;Eni;46.1517115;12.6614450;;;Chiaranda Walter;Gasolio;2.340;Servito;20261227
 8684;Eni;45.9600500;12.5121000;;;;Benzina;1.870;SelfService;20261226
 8684;Eni;45.9600500;12.5121000;;;;Benzina;2.080;Servito;20261226
 8684;Eni;45.9600500;12.5121000;;;;Blue Diesel;2.230;SelfService;20261226
@@ -966,18 +972,18 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 8684;Eni;45.9600500;12.5121000;;;;Gasolio;2.340;Servito;20261226
 8684;Eni;45.9600500;12.5121000;;;;HVOlution;2.130;SelfService;20261226
 8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Benzina;1.930;SelfService;20261226
-8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Benzina;2.140;Servito;20261224
+8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Benzina;2.140;Servito;20261227
 8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Blue Diesel;2.309;SelfService;20261226
 8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Blue Diesel;2.519;Servito;20261226
 8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Blue Super;1.999;SelfService;20261226
 8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Blue Super;2.209;Servito;20261226
 8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Gasolio;2.190;SelfService;20261226
-8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Gasolio;2.400;Servito;20261224
-8854;Eni;46.1398348;13.2216678;;;;Benzina;1.875;SelfService;20261225
+8688;Agip;46.0406755;12.5418313;;;Ema.Tom di Quaia Elio e C. S.A.S.;Gasolio;2.400;Servito;20261227
+8854;Eni;46.1398348;13.2216678;;;;Benzina;1.875;SelfService;20261228
 8854;Eni;46.1398348;13.2216678;;;;Benzina;2.095;Servito;20261226
-8854;Eni;46.1398348;13.2216678;;;;Blue Diesel;2.235;SelfService;20261225
+8854;Eni;46.1398348;13.2216678;;;;Blue Diesel;2.235;SelfService;20261228
 8854;Eni;46.1398348;13.2216678;;;;Blue Diesel;2.455;Servito;20261226
-8854;Eni;46.1398348;13.2216678;;;;Gasolio;2.135;SelfService;20261225
+8854;Eni;46.1398348;13.2216678;;;;Gasolio;2.135;SelfService;20261228
 8854;Eni;46.1398348;13.2216678;;;;Gasolio;2.355;Servito;20261226
 9001;Q8;46.0630539;12.5977319;;;Servizi & Gestioni Italia S.R.L.;Benzina;1.869;SelfService;20261226
 9001;Q8;46.0630539;12.5977319;;;Servizi & Gestioni Italia S.R.L.;Gasolio;2.129;SelfService;20261226
@@ -987,15 +993,15 @@ ref;brand;lat;lon;;;operator;fuel;price;isself;updated
 9179;Fly;46.0926934;13.0730984;;;Lb di Lauzzana Rita;Benzina;1.859;SelfService;20261223
 9179;Fly;46.0926934;13.0730984;;;Lb di Lauzzana Rita;Gasolio;2.099;Servito;20261223
 9179;Fly;46.0926934;13.0730984;;;Lb di Lauzzana Rita;Gasolio;2.099;SelfService;20261223
-9575;Tamoil;45.9652460;12.9644680;;;Tigi S.A.S. di Tribos Giovanni & C.;Benzina;1.879;Servito;20261226
-9575;Tamoil;45.9652460;12.9644680;;;Tigi S.A.S. di Tribos Giovanni & C.;Benzina;1.879;SelfService;20261225
-9575;Tamoil;45.9652460;12.9644680;;;Tigi S.A.S. di Tribos Giovanni & C.;Gasolio;2.129;Servito;20261226
-9575;Tamoil;45.9652460;12.9644680;;;Tigi S.A.S. di Tribos Giovanni & C.;Gasolio;2.129;SelfService;20261225
-9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Benzina;1.999;Servito;20261224
-9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Benzina;1.999;SelfService;20261224
-9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Gasolio Premium;2.459;Servito;20261224
-9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Gasolio Premium;2.459;SelfService;20261224
-9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Gasolio;2.269;Servito;20261224
-9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Gasolio;2.269;SelfService;20261224
-9917;IP;46.0705516;13.1966348;;;Stazione di Servizio Ip di Bacinello Alfio e Mauro S.N.C.;Benzina;1.829;Servito;20261221
-9917;IP;46.0705516;13.1966348;;;Stazione di Servizio Ip di Bacinello Alfio e Mauro S.N.C.;Gasolio;2.099;Servito;20261221
+9575;Tamoil;45.9652460;12.9644680;;;Tigi S.A.S. di Tribos Giovanni & C.;Benzina;1.879;Servito;20261228
+9575;Tamoil;45.9652460;12.9644680;;;Tigi S.A.S. di Tribos Giovanni & C.;Benzina;1.879;SelfService;20261227
+9575;Tamoil;45.9652460;12.9644680;;;Tigi S.A.S. di Tribos Giovanni & C.;Gasolio;2.129;Servito;20261228
+9575;Tamoil;45.9652460;12.9644680;;;Tigi S.A.S. di Tribos Giovanni & C.;Gasolio;2.129;SelfService;20261227
+9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Benzina;1.999;Servito;20261228
+9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Benzina;1.999;SelfService;20261228
+9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Gasolio Premium;2.459;Servito;20261228
+9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Gasolio Premium;2.459;SelfService;20261228
+9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Gasolio;2.269;Servito;20261228
+9737;Esso;45.6253684;13.7953265;;;Riva Stefano;Gasolio;2.269;SelfService;20261228
+9917;IP;46.0705516;13.1966348;;;Stazione di Servizio Ip di Bacinello Alfio e Mauro S.N.C.;Benzina;1.829;Servito;20261228
+9917;IP;46.0705516;13.1966348;;;Stazione di Servizio Ip di Bacinello Alfio e Mauro S.N.C.;Gasolio;2.099;Servito;20261228
